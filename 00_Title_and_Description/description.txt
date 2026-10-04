@@ -1,0 +1,15 @@
+NeverDark: Dim, Don't Drop — Transformer-Level Flexibility that Keeps Every Home Powered Through Renewable Gaps
+
+As India's grid turns greener, evening solar drop-off and cloudy afternoons leave states short of power. Today, a DISCOM's practical response is to trip whole 11 kV feeders in rotation, plunging thousands of homes and shops into total darkness at once. For a low-income family, losing 40% of supply is an inconvenience; losing 100% is a crisis. The light, fan, phone charger and a shop's freezer need only 150–300 W.
+
+NeverDark replaces feeder load-shedding with dimming. Instead of cutting a feeder, the DISCOM sends each distribution transformer a signed flex request: "reduce 60 kW from 6 to 8 pm". A low-cost edge controller at the transformer meets that target locally, in a fixed and published order: first a shared second-life battery, then flexible loads moved to cheap solar hours, then a common soft cap applied through the remote load-limit relay of the prepaid smart meters India is already installing under RDSS. No home ever goes below a protected 250 W lifeline, and critical loads such as clinic fridges, anganwadis and street lights are never capped. During real network faults, the hub powers a dedicated "Cool & Charge" circuit for medicines and phone charging.
+
+The design is built for people at the edge of the grid. Households need no smartphone: they enrol by missed call, receive a day-ahead "grid weather" SMS in Tamil or their own language, ask a free voice line "can I run my mixer now?", and see the grid's state on a ₹200 three-colour Mood Light. Verified load shifts earn Flex Credits directly on the prepaid meter, and a monthly fairness receipt shows each home how it was treated. A Medical Priority Pass, Heatwave Shield and Exam Mode let the community protect those who need power most.
+
+Security is designed so that the worst an attacker can do is dim, never black out. Meter firmware rejects any cap below the lifeline floor, mass commands need two keys (DISCOM and local operator), and the edge controller completes events even if the cloud fails. Household data is aggregated at transformer level, in line with the DPDP Act.
+
+The hub is owned and run by a women's self-help group as a micro-enterprise. It earns from a daytime e-rickshaw charging bay, DISCOM flexibility and availability payments, and lifeline subscriptions of ₹30 a month (about ₹1 a day). A hub costs about ₹18.3 lakh per transformer and pays back in about 3.9 years with a DISCOM availability fee and a 50% capex grant. The software-only NeverDark Lite needs no new hardware.
+
+In a one-year, 15-minute simulation of a 280-connection transformer with 139 deficit events, measured against feeder tripping on identical inputs, zero-power hours during deficits fell from 21.7 to 0.01 per connection per month (99.9% lower). Homes received 93% of their demand instead of none, and even without a battery NeverDark Lite cut zero-power hours by about 97%.
+
+NeverDark plugs beneath Schneider Electric's EcoStruxure ADMS and DERMS, carrying their decisions to the last transformer and the last household, without major grid reinforcement.
