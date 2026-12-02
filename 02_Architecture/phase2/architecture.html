@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>NeverDark Prototype Architecture</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  html,body{margin:0;background:#fff;font-family:Inter,system-ui,sans-serif}
+  svg text{font-family:Inter,system-ui,sans-serif}
+  .page{width:1600px;height:1000px}
+</style></head>
+<body><div class="page">
+<svg width="1600" height="1000" viewBox="0 0 1600 1000" xmlns="http://www.w3.org/2000/svg">
+<defs>
+  <marker id="aT" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#0f766e"/></marker>
+  <marker id="aB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2563eb"/></marker>
+  <marker id="aO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#ea580c"/></marker>
+  <marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#16a34a"/></marker>
+  <style>
+    .t{font-size:15px;font-weight:700;fill:#0f172a}.s{font-size:12px;fill:#475569}.xs{font-size:11px;fill:#64748b}
+    .lane{font-size:12px;font-weight:800;letter-spacing:.12em;fill:#0f766e}
+    .box{fill:#fff;stroke:#cbd5e1;stroke-width:1.5}.impl{fill:#ecfdf5;stroke:#0f766e;stroke-width:2}
+    .ext{fill:#f8fafc;stroke:#94a3b8;stroke-width:1.5;stroke-dasharray:6 4}
+    .cmd{stroke:#0f766e;stroke-width:2.5;fill:none}.dat{stroke:#2563eb;stroke-width:2;fill:none;stroke-dasharray:7 4}
+    .en{stroke:#ea580c;stroke-width:3;fill:none}.mon{stroke:#16a34a;stroke-width:2;fill:none;stroke-dasharray:2 4}
+    .badge{font-size:10.5px;font-weight:800;fill:#0f766e}
+  </style>
+</defs>
+<rect width="1600" height="1000" fill="#fff"/>
+<text x="40" y="48" font-size="28" font-weight="800" fill="#0f172a">NeverDark: prototype architecture</text>
+<text x="40" y="74" font-size="15" fill="#475569">One algorithm, two runtimes. The Python edge controller (on the transformer pole) and the browser control room run the same dispatch, signing and ledger code, checked by shared test vectors.</text>
+
+<!-- lanes -->
+<rect x="30" y="100" width="1540" height="250" rx="16" fill="#f8fafc"/>
+<text x="50" y="126" class="lane">CLOUD PLATFORM · DISCOM AND PARTNERS</text>
+<rect x="30" y="365" width="1540" height="300" rx="16" fill="#f0fdfa"/>
+<text x="1550" y="391" text-anchor="end" class="lane">EDGE · ONE HUB PER DISTRIBUTION TRANSFORMER (DT-114)</text>
+<rect x="30" y="680" width="1540" height="250" rx="16" fill="#fffbeb"/>
+<text x="1550" y="708" text-anchor="end" class="lane" style="fill:#92400e">HOMES, SHOPS AND COMMUNITY · 250 HOMES + 30 SHOPS</text>
+
+<!-- cloud boxes -->
+<rect x="50" y="140" width="250" height="88" rx="12" class="ext"/><text x="66" y="166" class="t">EcoStruxure ADMS / DERMS</text>
+<text x="66" y="186" class="s">feeder-level shortfall and</text><text x="66" y="202" class="s">hubs as dispatchable resources</text><text x="66" y="220" class="xs">integration point (pilot)</text>
+<rect x="50" y="242" width="250" height="88" rx="12" class="ext"/><text x="66" y="268" class="t">Data sources</text>
+<text x="66" y="288" class="s">SLDC schedule · IMD weather</text><text x="66" y="304" class="s">RDSS smart-meter head-end (AMI)</text><text x="66" y="322" class="xs">synthetic in the prototype</text>
+
+<rect x="340" y="140" width="250" height="190" rx="12" class="impl"/><text x="356" y="166" class="t">DISCOM control room</text><text x="356" y="184" class="badge">● BUILT · web view 2</text>
+<text x="356" y="208" class="s">Feeder stress map</text><text x="356" y="226" class="s">Split cut by verified flex</text><text x="356" y="244" class="s">(planSplit)</text>
+<rect x="356" y="262" width="218" height="52" rx="10" fill="#0f766e"/><text x="465" y="284" text-anchor="middle" font-size="13" font-weight="800" fill="#fff">KEY 1 · ECDSA P-256</text><text x="465" y="302" text-anchor="middle" font-size="11" fill="#ccfbf1">signs the flex request</text>
+
+<rect x="630" y="140" width="300" height="190" rx="12" class="impl"/><text x="646" y="166" class="t">NeverDark cloud services</text><text x="646" y="184" class="badge">● BUILT · Python + web views 1, 7</text>
+<text x="646" y="208" class="s">Day-ahead forecaster (OLS, 4.7% evening MAPE)</text>
+<text x="646" y="228" class="s">Grid-weather risk score → SMS / IVR</text>
+<text x="646" y="248" class="s">Settlement: Flex Credits, Reliability Refund</text>
+<text x="646" y="268" class="s">Fairness receipts and service-share Gini</text>
+<text x="646" y="288" class="s">Ledger mirror for the ward committee</text>
+<text x="646" y="312" class="xs">one-year simulation: 04_Simulation (Python)</text>
+
+<rect x="970" y="140" width="270" height="190" rx="12" class="impl"/><text x="986" y="166" class="t">Energy Sakhi app</text><text x="986" y="184" class="badge">● BUILT · web view 3</text>
+<text x="986" y="208" class="s">Local policy checklist</text><text x="986" y="226" class="s">Hub health, Battery Passport</text><text x="986" y="244" class="s">Medical Priority Passes</text>
+<rect x="986" y="262" width="238" height="52" rx="10" fill="#0f766e"/><text x="1105" y="284" text-anchor="middle" font-size="13" font-weight="800" fill="#fff">KEY 2 · ECDSA P-256</text><text x="1105" y="302" text-anchor="middle" font-size="11" fill="#ccfbf1">co-signs within policy</text>
+
+<rect x="1280" y="140" width="270" height="190" rx="12" class="ext"/><text x="1296" y="166" class="t">SMS / IVR gateway</text>
+<text x="1296" y="190" class="s">Tamil · English · Hindi</text><text x="1296" y="208" class="s">missed-call enrolment</text><text x="1296" y="226" class="s">"Ask the Grid" voice line</text>
+<text x="1296" y="250" class="badge">● message logic BUILT (web view 5)</text><text x="1296" y="268" class="xs">telecom provider: integration point</text>
+
+<!-- edge -->
+<rect x="50" y="405" width="830" height="240" rx="14" class="impl"/>
+<text x="318" y="432" class="t">Edge controller on the pole</text><text x="535" y="432" class="badge">● BUILT · Python neverdark_edge = browser engine.js</text>
+<rect x="68" y="448" width="190" height="180" rx="10" class="box"/><text x="82" y="472" font-size="13" font-weight="800" fill="#0f172a">1 · Verify & arm</text>
+<text x="82" y="494" class="s">both signatures</text><text x="82" y="512" class="s">floor ≥ 250 W</text><text x="82" y="530" class="s">≤ 60% of rating</text><text x="82" y="548" class="s">window ≤ 4 h</text><text x="82" y="566" class="s">nonce, 3/day limit</text><text x="82" y="590" class="xs">runs offline once armed</text>
+<rect x="272" y="448" width="330" height="180" rx="10" class="box"/><text x="286" y="472" font-size="13" font-weight="800" fill="#0f172a">2 · Dispatch every minute</text>
+<text x="286" y="496" class="s">① hub battery (energy-budgeted, 10% reserve)</text><text x="286" y="516" class="s">② pause deferrable: e-rickshaw bay, pumps</text>
+<text x="286" y="536" class="s">③ one common soft cap, 50 W steps</text><text x="286" y="556" class="s">④ lifeline floors: 250 / 500 / 600 W</text>
+<text x="286" y="576" class="s">⑤ only if still short: fair 15-min turns,</text><text x="300" y="594" class="s">never Medical Priority homes</text><text x="286" y="616" class="xs">bisection water-filling · cap hysteresis</text>
+<rect x="616" y="448" width="250" height="180" rx="10" class="box"/><text x="630" y="472" font-size="13" font-weight="800" fill="#0f172a">3 · Sign, log, report</text>
+<text x="630" y="496" class="s">signed group-cap broadcast</text><text x="630" y="516" class="s">signed rotation turns</text><text x="630" y="536" class="s">SHA-256 hash-chained ledger</text><text x="630" y="556" class="s">per-meter tallies</text><text x="630" y="576" class="s">for settlement</text><text x="630" y="604" class="xs">edge key 3 · replay-safe seq</text>
+
+<rect x="920" y="405" width="300" height="240" rx="14" class="box"/><text x="938" y="432" class="t">Transformer hub hardware</text>
+<text x="938" y="458" class="s">Second-life LFP 120 kWh (96 usable)</text><text x="938" y="478" class="s">50 kW bidirectional inverter</text>
+<text x="938" y="498" class="s">Interlocked isolation switch</text><text x="938" y="518" class="s">(never back-feeds the street)</text>
+<text x="938" y="538" class="s">Daytime e-rickshaw charging bay</text><text x="938" y="558" class="s">DT meter: cross-checks all homes</text>
+<text x="938" y="586" class="badge">● modelled in software (battery,</text><text x="938" y="602" class="badge">  outage islanding, cold-load restore)</text><text x="938" y="624" class="xs">hardware: pilot phase</text>
+
+<rect x="1260" y="405" width="290" height="240" rx="14" class="box"/><text x="1278" y="432" class="t">Critical circuit</text>
+<text x="1278" y="458" class="s">clinic medicine fridge 1.5 kW</text><text x="1278" y="478" class="s">anganwadi 1.0 kW</text><text x="1278" y="498" class="s">street lights 2.5 kW</text><text x="1278" y="518" class="s">phone charging point 1.0 kW</text>
+<text x="1278" y="546" class="s">Never capped. On battery</text><text x="1278" y="564" class="s">during network faults.</text><text x="1278" y="596" class="badge">● BUILT · outage view 6</text>
+
+<!-- field -->
+<rect x="50" y="720" width="520" height="190" rx="14" class="impl"/><text x="68" y="746" class="t">Prepaid smart meters ×280 (RDSS)</text><text x="68" y="764" class="badge">● BUILT · firmware emulator (Python + JS)</text>
+<text x="68" y="790" class="s">accepts only edge-signed commands · rejects cap &lt; 250 W</text><text x="68" y="810" class="s">raises cap to own floor (shop 500 W, medical 600 W)</text>
+<text x="68" y="830" class="s">max 4 h window, auto-release · replay protection</text><text x="68" y="850" class="s">rotation turn ≤ 15 min, ≥ 60 min apart, refused by medical meters</text>
+<text x="68" y="882" class="xs">uses the meter's existing load-limit relay: no new hardware per home</text>
+<rect x="610" y="720" width="300" height="190" rx="14" class="impl"/><text x="628" y="746" class="t">Household interfaces</text><text x="628" y="764" class="badge">● BUILT · web view 5</text>
+<text x="628" y="790" class="s">₹200 Grid Mood Light (G / A / R)</text><text x="628" y="810" class="s">SMS: advisory, saving mode, receipt</text><text x="628" y="830" class="s">IVR keypad: "Can I run my mixer?"</text><text x="628" y="850" class="s">Flex Credits on the prepaid balance</text><text x="628" y="882" class="xs">no smartphone or app needed</text>
+<rect x="950" y="720" width="280" height="190" rx="14" class="box"/><text x="968" y="746" class="t">Ward committee</text>
+<text x="968" y="772" class="s">votes on priority modes</text><text x="968" y="792" class="s">(Exam, Heatwave, Livelihood)</text><text x="968" y="812" class="s">verifies the hash chain</text><text x="968" y="832" class="s">reviews fairness receipts</text><text x="968" y="872" class="badge">● chain check BUILT · view 7</text>
+<rect x="1270" y="720" width="280" height="190" rx="14" class="box"/><text x="1288" y="746" class="t">SHG hub enterprise</text>
+<text x="1288" y="772" class="s">owns and runs the hub</text><text x="1288" y="792" class="s">e-rickshaw charging margin</text><text x="1288" y="812" class="s">DISCOM flex + availability fee</text><text x="1288" y="832" class="s">₹30/month lifeline fee</text><text x="1288" y="872" class="xs">05_Unit_Economics workbook</text>
+
+<!-- flows -->
+<path d="M300 185 H336" class="dat" marker-end="url(#aB)"/>
+<path d="M300 300 H318 V342 H700 V334" class="dat" marker-end="url(#aB)"/>
+<path d="M590 200 H626" class="dat" marker-end="url(#aB)"/>
+<path d="M930 235 H966" class="dat" marker-end="url(#aB)"/>
+<path d="M780 140 V114 H1415 V136" class="dat" marker-end="url(#aB)"/>
+<path d="M465 330 V358 H150 V444" class="cmd" marker-end="url(#aT)"/>
+<path d="M1105 330 V372 H200 V444" class="cmd" marker-end="url(#aT)"/>
+<path d="M760 448 V338" class="dat" marker-end="url(#aB)"/>
+<path d="M880 525 H916" class="cmd" marker-end="url(#aT)"/>
+<path d="M1220 525 H1256" class="en" marker-end="url(#aO)"/>
+<path d="M741 628 V668 H300 V716" class="cmd" marker-end="url(#aT)"/>
+<path d="M1000 645 V676 H420 V716" class="en" marker-end="url(#aO)"/>
+<path d="M1550 300 H1562 V686 H800 V716" class="dat" marker-end="url(#aB)"/>
+<path d="M760 910 V922 H1400 V914" class="mon" marker-end="url(#aG)"/>
+<text x="1080" y="915" class="xs">₹30/month lifeline fee</text>
+<!-- legend -->
+<g transform="translate(40,950)">
+  <rect x="0" y="-14" width="1520" height="40" rx="10" fill="#f8fafc"/>
+  <line x1="16" y1="6" x2="56" y2="6" class="cmd"/><text x="64" y="10" class="s">signed commands</text>
+  <line x1="200" y1="6" x2="240" y2="6" class="dat"/><text x="248" y="10" class="s">data</text>
+  <line x1="320" y1="6" x2="360" y2="6" class="en"/><text x="368" y="10" class="s">energy</text>
+  <line x1="450" y1="6" x2="490" y2="6" class="mon"/><text x="498" y="10" class="s">money</text>
+  <rect x="590" y="-4" width="26" height="18" rx="4" class="impl"/><text x="624" y="10" class="s">built and tested in this prototype</text>
+  <rect x="880" y="-4" width="26" height="18" rx="4" class="ext"/><text x="914" y="10" class="s">external system: integration point for the pilot</text>
+  <text x="1500" y="10" text-anchor="end" class="xs">github.com/Pranav-1307/Zynq_NeverDark · 07_Prototype</text>
+</g>
+</svg>
+</div></body></html>
