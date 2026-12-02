@@ -46,7 +46,7 @@ Designed integration points for the pilot (stubbed with synthetic data today): S
 No real household data is used. In a pilot, the inputs become DISCOM transformer-meter and RDSS smart-meter data, SLDC schedules and IMD weather. Unit-economics prices are planning estimates.
 
 ### 8. Demo video link, 3–5 minutes  **[YOU]**
-Upload `NeverDark_Demo.mp4` (3 min 18 s, captioned) to YouTube as **Unlisted**, or to Google Drive with "Anyone with the link can view", and paste the link here. A voice-over script is in `DEMO_VIDEO_SCRIPT.md` if you want to narrate it.
+Upload `NeverDark_Demo_Narrated.mp4` (4 min 20 s, captioned, with English voice-over) to YouTube as **Unlisted**, or to Google Drive with "Anyone with the link can view", and paste the link here.
 
 ### 9. Live demo, app or website link, if any
 https://pranav-1307.github.io/Zynq_NeverDark/
