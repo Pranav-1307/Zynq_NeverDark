@@ -1,5 +1,47 @@
 # NeverDark demo video: script and voice-over
 
+**Recommended upload: `NeverDark_Demo_Narrated.mp4`** (4 min 20 s, captions plus an English voice-over). The voice is generated with the open-source Kokoro text-to-speech model. Where a line runs longer than its caption, the video holds that frame, so voice and screen stay in sync.
+`NeverDark_Demo.mp4` (3 min 18 s) is the same recording with captions only and no audio.
+
+## Narration (as spoken in the narrated video)
+
+If you prefer your own voice, read these lines. Each starts when its caption appears.
+
+| # | Caption appears (silent version) | Narration |
+|---|---|---|
+| 1 | 0:01 | NeverDark: dim, don't drop. We are Team Zynq, for Challenge 3, grid reliability. |
+| 2 | 0:05 | When renewable supply falls short, DISCOMs trip whole feeders, and every home goes dark. Tonight, transformer D T 114 faces a 75 kilowatt shortfall, from 6 to 8 PM. |
+| 3 | 0:11 | A feeder trip would leave 280 homes and shops dark: 560 zero-power connection-hours. With NeverDark, it's zero. Everything you see is computed live by our working controller. |
+| 4 | 0:18 | Step 1, the day before. A day-ahead forecast, with under 5 percent evening error, flags a red risk. |
+| 5 | 0:25 | At 1:30 PM, homes get a grid weather SMS, in Tamil or English. Half of them move pumps and washing to the afternoon, about 18 kilowatts less at peak. |
+| 6 | 0:33 | Step 2. Instead of tripping the feeder, the DISCOM splits its 330 kilowatt cut across six transformers. D T 114 gets 75. |
+| 7 | 0:39 | The old way: 1,455 homes at zero, for two hours. |
+| 8 | 0:44 | The request is signed with key 1, using real ECDSA cryptography. Key 1 alone cannot cap a single meter. |
+| 9 | 0:50 | Step 3. The Energy Sakhi, a women's self-help group member who runs the hub, checks local policy: the lifeline floor, the transformer rating, and Medical Priority homes. |
+| 10 | 0:57 | She co-signs with key 2, and only now is the plan armed. It runs on the pole, even if the cloud goes down. |
+| 11 | 1:03 | Step 4. Every minute, the edge controller uses the hub battery first, then deferrable loads, then one common soft cap. Never below 250 watts per home. |
+| 12 | 1:09 | Blue is the battery, yellow the paused e-rickshaw bay and pumps, purple the soft cap. Demand stays under the red line the DISCOM allows. |
+| 13 | 1:16 | No meter ever goes to zero. The cap starts at 800 watts and relaxes, so lights, fans and phone charging stay on everywhere. |
+| 14 | 1:24 | Compare that with today: a feeder trip leaves all 280 meters at zero. |
+| 15 | 1:31 | Make the shortfall much deeper, 130 kilowatts. Caps fall to the 250 watt lifeline, and only then do short, fair rotation turns begin. Zero-power hours still fall by 89 percent. |
+| 16 | 1:39 | Every decision is signed and written to a hash-chained log. |
+| 17 | 1:45 | Step 5. Households need no smartphone: a 200 rupee Mood Light, SMS, and a free voice line. |
+| 18 | 1:52 | Can I run my mixer now? The voice line answers from this home's live cap. |
+| 19 | 1:59 | Messages come in Tamil, and after the event, a fairness receipt with Flex Credits. |
+| 20 | 2:07 | Step 6. In a real network fault, the hub isolates itself, and keeps the clinic fridge, street lights and phone charging on. |
+| 21 | 2:14 | When power returns, homes come back in staggered groups, so the surge stays within the transformer's rating. |
+| 22 | 2:21 | Step 7: verify and settle. No meter went dark, and 117 homes earned Flex Credits. |
+| 23 | 2:27 | Anyone can verify the log. Every hash is recomputed in the browser. |
+| 24 | 2:32 | Change a single past cap, and the chain breaks at that entry. |
+| 25 | 2:45 | Our security lab runs six real attacks against the same code, and every one is blocked. A hacked server ordering zero watts is refused by the meter itself. The worst case is dimming, never a blackout. |
+| 26 | 2:53 | Over a full simulated year, NeverDark cuts zero-power hours by 99.9 percent, and serves 92.9 percent of demand during deficits. |
+| 27 | 3:01 | One algorithm, two runtimes: a Python edge controller and this browser app, with 29 automated tests that prove they agree. |
+| 28 | 3:09 | NeverDark: dim, don't drop. Clean power, dependable, neighbourhood by neighbourhood. Thank you. |
+
+To rebuild the narrated video: `cd voiceover`, put `kokoro.onnx` and `voices.bin` (from the kokoro-onnx GitHub releases, model-files-v1.0) in `voiceover/tts/`, `pip install kokoro-onnx soundfile`, then `python synth.py af_heart 1.05 && python build.py`.
+
+## Original caption script
+
 `NeverDark_Demo.mp4` is a 3 min 18 s screen recording of the live prototype with on-screen captions. It has no audio.
 You can upload it as it is, or record a voice-over by reading the lines below (each line matches the caption on screen at that time).
 
