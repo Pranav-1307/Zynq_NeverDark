@@ -1,6 +1,48 @@
 # NeverDark — Submission Package
 Schneider Electric Hackathon · Grid Reliability — Renewable Intermittency
 
+## Phase 2: working prototype
+
+**Live demo:** https://pranav-1307.github.io/Zynq_NeverDark/ · **Prototype stage:** working software · **Demo video:** `08_Phase2_Submission/NeverDark_Demo.mp4`
+
+| Phase 2 item | Where |
+|---|---|
+| Web control room (DISCOM, Energy Sakhi, transformer live, household, outage, audit, security lab) | `07_Prototype/web/` (static, no build step) |
+| Edge controller reference implementation (dispatch engine, two-key ECDSA, meter firmware, hash-chained ledger, settlement, forecaster) | `07_Prototype/edge/neverdark_edge/` |
+| Tests: 22 Python + 7 cross-language (browser = Python, shared vectors) | `07_Prototype/edge/tests/`, `07_Prototype/web/test/`, `07_Prototype/vectors/` |
+| Prototype architecture diagram | `02_Architecture/phase2/NeverDark_Prototype_Architecture.pdf` (+ `.png`) |
+| Phase 2 deck, 15 slides | `06_Presentation/phase2/NeverDark_Phase2_Deck.pdf` (source: `deck.html`) |
+| Screenshots | `08_Phase2_Submission/screenshots/` |
+| Portal answers, video script | `08_Phase2_Submission/PORTAL_ANSWERS.md`, `DEMO_VIDEO_SCRIPT.md` |
+
+### Run it
+```
+# Python edge controller
+cd 07_Prototype/edge
+pip install -r requirements.txt
+python -m pytest                              # 22 tests
+python -m neverdark_edge.demo --reduce 75     # one deficit evening on DT-114
+python -m neverdark_edge.forecast             # forecaster backtest
+
+# Browser control room
+cd ../web
+node --test test/engine.test.mjs              # 7 cross-checks against Python
+python -m http.server 8000                    # open http://localhost:8000
+```
+
+### Prototype results (DT-114, 280 connections, 18:00–20:00, synthetic loads)
+| Shortfall | Zero-power connection-hours | Least-served home |
+|---|---|---|
+| Feeder trip (baseline) | 560 | 0% |
+| NeverDark 75 kW | 0 | 95% |
+| NeverDark 100 kW | 0 | 35% |
+| NeverDark 130 kW | 61 (−89%) | 18% |
+| NeverDark Lite (no battery) 75 kW | 18.5 (−97%) | 26% |
+
+---
+
+## Round 1 package
+
 **Dim, don't drop:** when renewable supply falls short, the DISCOM sends each transformer a flex request instead of tripping the feeder. A shared second-life battery, load moved to solar hours and soft caps on prepaid smart meters absorb it, and no home goes below a 250 W lifeline.
 
 ## What is in this folder (mapped to the brief)
