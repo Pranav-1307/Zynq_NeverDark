@@ -1,0 +1,2449 @@
+{
+ "dispatch": [
+  {
+   "connections": [
+    {
+     "id": "M00",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M01",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M02",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M03",
+     "kind": "home",
+     "medical": true
+    },
+    {
+     "id": "M04",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M05",
+     "kind": "home",
+     "medical": false
+    }
+   ],
+   "loads": {
+    "M00": 0.7251,
+    "M01": 2.0316,
+    "M02": 1.3981,
+    "M03": 1.7566,
+    "M04": 0.1027,
+    "M05": 2.0621
+   },
+   "deferrables": [
+    {
+     "id": "EV-BAY",
+     "kw": 3.0
+    },
+    {
+     "id": "PUMPS",
+     "kw": 1.5
+    }
+   ],
+   "critical_kw": 1.0,
+   "allocation_kw": 12.8974,
+   "battery": {
+    "max_kw": 5.0,
+    "usable_kwh": 96.0,
+    "soc_kwh": 96.0
+   },
+   "battery_limit_kw": null,
+   "dt_h": 0.016666666666666666,
+   "expected": {
+    "demand_kw": 13.5762,
+    "allocation_kw": 12.8974,
+    "need_kw": 0.6788,
+    "battery_kw": 0.6788,
+    "deferrable_kw": 0.0,
+    "paused": [],
+    "cap_level_kw": null,
+    "capped_kw": 0.0,
+    "caps": {},
+    "rotated": [],
+    "rotated_kw": 0.0,
+    "shortfall_kw": 0.0,
+    "grid_kw": 12.8974,
+    "soc_after": 95.987703
+   }
+  },
+  {
+   "connections": [
+    {
+     "id": "M00",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M01",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M02",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M03",
+     "kind": "home",
+     "medical": true
+    },
+    {
+     "id": "M04",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M05",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M06",
+     "kind": "shop",
+     "medical": false
+    },
+    {
+     "id": "M07",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M08",
+     "kind": "home",
+     "medical": false
+    }
+   ],
+   "loads": {
+    "M00": 0.1272,
+    "M01": 0.353,
+    "M02": 1.0518,
+    "M03": 1.7103,
+    "M04": 0.9789,
+    "M05": 0.2545,
+    "M06": 0.9133,
+    "M07": 1.8434,
+    "M08": 0.7073
+   },
+   "deferrables": [],
+   "critical_kw": 1.0,
+   "allocation_kw": 7.8669,
+   "battery": {
+    "max_kw": 5.0,
+    "usable_kwh": 96.0,
+    "soc_kwh": 30.0
+   },
+   "battery_limit_kw": 2.0,
+   "dt_h": 0.016666666666666666,
+   "expected": {
+    "demand_kw": 8.9397,
+    "allocation_kw": 7.8669,
+    "need_kw": 1.0728,
+    "battery_kw": 1.0728,
+    "deferrable_kw": 0.0,
+    "paused": [],
+    "cap_level_kw": null,
+    "capped_kw": 0.0,
+    "caps": {},
+    "rotated": [],
+    "rotated_kw": 0.0,
+    "shortfall_kw": 0.0,
+    "grid_kw": 7.8669,
+    "soc_after": 29.980565
+   }
+  },
+  {
+   "connections": [
+    {
+     "id": "M00",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M01",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M02",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M03",
+     "kind": "home",
+     "medical": true
+    },
+    {
+     "id": "M04",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M05",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M06",
+     "kind": "shop",
+     "medical": false
+    },
+    {
+     "id": "M07",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M08",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M09",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M10",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M11",
+     "kind": "home",
+     "medical": false
+    }
+   ],
+   "loads": {
+    "M00": 0.5501,
+    "M01": 1.1996,
+    "M02": 1.9384,
+    "M03": 1.2803,
+    "M04": 0.7552,
+    "M05": 1.4364,
+    "M06": 1.9294,
+    "M07": 1.0141,
+    "M08": 1.9564,
+    "M09": 2.4313,
+    "M10": 1.345,
+    "M11": 0.7262
+   },
+   "deferrables": [
+    {
+     "id": "EV-BAY",
+     "kw": 3.0
+    },
+    {
+     "id": "PUMPS",
+     "kw": 1.5
+    }
+   ],
+   "critical_kw": 1.0,
+   "allocation_kw": 17.8705,
+   "battery": {
+    "max_kw": 5.0,
+    "usable_kwh": 96.0,
+    "soc_kwh": 10.0
+   },
+   "battery_limit_kw": 0.5,
+   "dt_h": 0.016666666666666666,
+   "expected": {
+    "demand_kw": 22.0624,
+    "allocation_kw": 17.8705,
+    "need_kw": 4.1919,
+    "battery_kw": 0.5,
+    "deferrable_kw": 3.6919,
+    "paused": [
+     "EV-BAY",
+     "PUMPS"
+    ],
+    "cap_level_kw": null,
+    "capped_kw": 0.0,
+    "caps": {},
+    "rotated": [],
+    "rotated_kw": 0.0,
+    "shortfall_kw": 0.0,
+    "grid_kw": 17.8705,
+    "soc_after": 9.990942
+   }
+  },
+  {
+   "connections": [
+    {
+     "id": "M00",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M01",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M02",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M03",
+     "kind": "home",
+     "medical": true
+    },
+    {
+     "id": "M04",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M05",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M06",
+     "kind": "shop",
+     "medical": false
+    },
+    {
+     "id": "M07",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M08",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M09",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M10",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M11",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M12",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M13",
+     "kind": "shop",
+     "medical": false
+    },
+    {
+     "id": "M14",
+     "kind": "home",
+     "medical": false
+    }
+   ],
+   "loads": {
+    "M00": 2.4091,
+    "M01": 0.603,
+    "M02": 1.1945,
+    "M03": 1.7517,
+    "M04": 1.039,
+    "M05": 0.8143,
+    "M06": 0.6814,
+    "M07": 1.7578,
+    "M08": 1.046,
+    "M09": 2.267,
+    "M10": 0.5616,
+    "M11": 2.0597,
+    "M12": 1.2659,
+    "M13": 1.5532,
+    "M14": 1.7836
+   },
+   "deferrables": [],
+   "critical_kw": 1.0,
+   "allocation_kw": 16.123,
+   "battery": {
+    "max_kw": 5.0,
+    "usable_kwh": 96.0,
+    "soc_kwh": 9.7
+   },
+   "battery_limit_kw": null,
+   "dt_h": 0.016666666666666666,
+   "expected": {
+    "demand_kw": 21.7878,
+    "allocation_kw": 16.123,
+    "need_kw": 5.6648,
+    "battery_kw": 5.0,
+    "deferrable_kw": 0.0,
+    "paused": [],
+    "cap_level_kw": 2.0,
+    "capped_kw": 0.7358,
+    "caps": {
+     "M00": 2.0,
+     "M09": 2.0,
+     "M11": 2.0
+    },
+    "rotated": [],
+    "rotated_kw": 0.0,
+    "shortfall_kw": 0.0,
+    "grid_kw": 16.052,
+    "soc_after": 9.60942
+   }
+  },
+  {
+   "connections": [
+    {
+     "id": "M00",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M01",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M02",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M03",
+     "kind": "home",
+     "medical": true
+    },
+    {
+     "id": "M04",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M05",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M06",
+     "kind": "shop",
+     "medical": false
+    },
+    {
+     "id": "M07",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M08",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M09",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M10",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M11",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M12",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M13",
+     "kind": "shop",
+     "medical": false
+    },
+    {
+     "id": "M14",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M15",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M16",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M17",
+     "kind": "home",
+     "medical": false
+    }
+   ],
+   "loads": {
+    "M00": 1.9212,
+    "M01": 0.7652,
+    "M02": 1.522,
+    "M03": 1.944,
+    "M04": 1.1915,
+    "M05": 0.4799,
+    "M06": 0.1501,
+    "M07": 1.6513,
+    "M08": 2.4762,
+    "M09": 1.4064,
+    "M10": 0.8116,
+    "M11": 1.8325,
+    "M12": 2.0702,
+    "M13": 1.2989,
+    "M14": 1.779,
+    "M15": 0.7107,
+    "M16": 1.8851,
+    "M17": 1.5724
+   },
+   "deferrables": [
+    {
+     "id": "EV-BAY",
+     "kw": 3.0
+    },
+    {
+     "id": "PUMPS",
+     "kw": 1.5
+    }
+   ],
+   "critical_kw": 1.0,
+   "allocation_kw": 20.7487,
+   "battery": {
+    "max_kw": 5.0,
+    "usable_kwh": 96.0,
+    "soc_kwh": 96.0
+   },
+   "battery_limit_kw": 2.0,
+   "dt_h": 0.016666666666666666,
+   "expected": {
+    "demand_kw": 30.9682,
+    "allocation_kw": 20.7487,
+    "need_kw": 10.2195,
+    "battery_kw": 2.0,
+    "deferrable_kw": 4.5,
+    "paused": [
+     "EV-BAY",
+     "PUMPS"
+    ],
+    "cap_level_kw": 1.45,
+    "capped_kw": 4.1539,
+    "caps": {
+     "M00": 1.45,
+     "M02": 1.45,
+     "M03": 1.45,
+     "M07": 1.45,
+     "M08": 1.45,
+     "M11": 1.45,
+     "M12": 1.45,
+     "M14": 1.45,
+     "M16": 1.45,
+     "M17": 1.45
+    },
+    "rotated": [],
+    "rotated_kw": 0.0,
+    "shortfall_kw": 0.0,
+    "grid_kw": 20.3143,
+    "soc_after": 95.963768
+   }
+  },
+  {
+   "connections": [
+    {
+     "id": "M00",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M01",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M02",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M03",
+     "kind": "home",
+     "medical": true
+    },
+    {
+     "id": "M04",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M05",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M06",
+     "kind": "shop",
+     "medical": false
+    },
+    {
+     "id": "M07",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M08",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M09",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M10",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M11",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M12",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M13",
+     "kind": "shop",
+     "medical": false
+    },
+    {
+     "id": "M14",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M15",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M16",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M17",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M18",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M19",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M20",
+     "kind": "shop",
+     "medical": false
+    }
+   ],
+   "loads": {
+    "M00": 1.9427,
+    "M01": 0.4586,
+    "M02": 1.8784,
+    "M03": 0.3074,
+    "M04": 0.7607,
+    "M05": 1.6142,
+    "M06": 0.9984,
+    "M07": 0.9036,
+    "M08": 2.1365,
+    "M09": 0.2605,
+    "M10": 1.969,
+    "M11": 0.1878,
+    "M12": 1.4579,
+    "M13": 1.4381,
+    "M14": 1.8232,
+    "M15": 0.1255,
+    "M16": 2.4959,
+    "M17": 2.0973,
+    "M18": 0.5404,
+    "M19": 1.476,
+    "M20": 2.0063
+   },
+   "deferrables": [],
+   "critical_kw": 1.0,
+   "allocation_kw": 16.727,
+   "battery": {
+    "max_kw": 5.0,
+    "usable_kwh": 96.0,
+    "soc_kwh": 30.0
+   },
+   "battery_limit_kw": 0.5,
+   "dt_h": 0.016666666666666666,
+   "expected": {
+    "demand_kw": 27.8784,
+    "allocation_kw": 16.727,
+    "need_kw": 11.1514,
+    "battery_kw": 0.5,
+    "deferrable_kw": 0.0,
+    "paused": [],
+    "cap_level_kw": 0.95,
+    "capped_kw": 10.9839,
+    "caps": {
+     "M00": 0.95,
+     "M02": 0.95,
+     "M05": 0.95,
+     "M06": 0.95,
+     "M08": 0.95,
+     "M10": 0.95,
+     "M12": 0.95,
+     "M13": 0.95,
+     "M14": 0.95,
+     "M16": 0.95,
+     "M17": 0.95,
+     "M19": 0.95,
+     "M20": 0.95
+    },
+    "rotated": [],
+    "rotated_kw": 0.0,
+    "shortfall_kw": 0.0,
+    "grid_kw": 16.3945,
+    "soc_after": 29.990942
+   }
+  },
+  {
+   "connections": [
+    {
+     "id": "M00",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M01",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M02",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M03",
+     "kind": "home",
+     "medical": true
+    },
+    {
+     "id": "M04",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M05",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M06",
+     "kind": "shop",
+     "medical": false
+    },
+    {
+     "id": "M07",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M08",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M09",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M10",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M11",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M12",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M13",
+     "kind": "shop",
+     "medical": false
+    },
+    {
+     "id": "M14",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M15",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M16",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M17",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M18",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M19",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M20",
+     "kind": "shop",
+     "medical": false
+    },
+    {
+     "id": "M21",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M22",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M23",
+     "kind": "home",
+     "medical": false
+    }
+   ],
+   "loads": {
+    "M00": 2.357,
+    "M01": 0.4304,
+    "M02": 0.2816,
+    "M03": 1.0831,
+    "M04": 1.7619,
+    "M05": 1.2876,
+    "M06": 2.1853,
+    "M07": 1.0496,
+    "M08": 1.165,
+    "M09": 0.2894,
+    "M10": 0.2023,
+    "M11": 2.1502,
+    "M12": 0.9682,
+    "M13": 1.8348,
+    "M14": 2.302,
+    "M15": 1.8864,
+    "M16": 2.0165,
+    "M17": 2.2486,
+    "M18": 0.8913,
+    "M19": 0.1883,
+    "M20": 2.1137,
+    "M21": 1.5441,
+    "M22": 2.0851,
+    "M23": 0.5776
+   },
+   "deferrables": [
+    {
+     "id": "EV-BAY",
+     "kw": 3.0
+    },
+    {
+     "id": "PUMPS",
+     "kw": 1.5
+    }
+   ],
+   "critical_kw": 1.0,
+   "allocation_kw": 20.352,
+   "battery": {
+    "max_kw": 5.0,
+    "usable_kwh": 96.0,
+    "soc_kwh": 10.0
+   },
+   "battery_limit_kw": null,
+   "dt_h": 0.016666666666666666,
+   "expected": {
+    "demand_kw": 38.4,
+    "allocation_kw": 20.352,
+    "need_kw": 18.048,
+    "battery_kw": 5.0,
+    "deferrable_kw": 4.5,
+    "paused": [
+     "EV-BAY",
+     "PUMPS"
+    ],
+    "cap_level_kw": 1.3,
+    "capped_kw": 8.8856,
+    "caps": {
+     "M00": 1.3,
+     "M04": 1.3,
+     "M06": 1.3,
+     "M11": 1.3,
+     "M13": 1.3,
+     "M14": 1.3,
+     "M15": 1.3,
+     "M16": 1.3,
+     "M17": 1.3,
+     "M20": 1.3,
+     "M21": 1.3,
+     "M22": 1.3
+    },
+    "rotated": [],
+    "rotated_kw": 0.0,
+    "shortfall_kw": 0.0,
+    "grid_kw": 20.0144,
+    "soc_after": 9.90942
+   }
+  },
+  {
+   "connections": [
+    {
+     "id": "M00",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M01",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M02",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M03",
+     "kind": "home",
+     "medical": true
+    },
+    {
+     "id": "M04",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M05",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M06",
+     "kind": "shop",
+     "medical": false
+    },
+    {
+     "id": "M07",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M08",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M09",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M10",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M11",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M12",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M13",
+     "kind": "shop",
+     "medical": false
+    },
+    {
+     "id": "M14",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M15",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M16",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M17",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M18",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M19",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M20",
+     "kind": "shop",
+     "medical": false
+    },
+    {
+     "id": "M21",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M22",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M23",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M24",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M25",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M26",
+     "kind": "home",
+     "medical": false
+    }
+   ],
+   "loads": {
+    "M00": 2.4806,
+    "M01": 0.9592,
+    "M02": 0.1582,
+    "M03": 1.3881,
+    "M04": 0.8613,
+    "M05": 1.2157,
+    "M06": 0.8992,
+    "M07": 0.4795,
+    "M08": 1.2547,
+    "M09": 1.798,
+    "M10": 0.4663,
+    "M11": 1.4776,
+    "M12": 1.3001,
+    "M13": 2.1168,
+    "M14": 1.7168,
+    "M15": 1.5636,
+    "M16": 0.6282,
+    "M17": 0.2935,
+    "M18": 2.4828,
+    "M19": 1.1502,
+    "M20": 1.3978,
+    "M21": 1.7117,
+    "M22": 2.1812,
+    "M23": 1.7302,
+    "M24": 0.74,
+    "M25": 1.983,
+    "M26": 0.8803
+   },
+   "deferrables": [],
+   "critical_kw": 1.0,
+   "allocation_kw": 16.7047,
+   "battery": {
+    "max_kw": 5.0,
+    "usable_kwh": 96.0,
+    "soc_kwh": 9.7
+   },
+   "battery_limit_kw": 2.0,
+   "dt_h": 0.016666666666666666,
+   "expected": {
+    "demand_kw": 36.3146,
+    "allocation_kw": 16.7047,
+    "need_kw": 19.6099,
+    "battery_kw": 2.0,
+    "deferrable_kw": 0.0,
+    "paused": [],
+    "cap_level_kw": 0.7,
+    "capped_kw": 17.8889,
+    "caps": {
+     "M00": 0.7,
+     "M01": 0.7,
+     "M03": 0.7,
+     "M04": 0.7,
+     "M05": 0.7,
+     "M06": 0.7,
+     "M08": 0.7,
+     "M09": 0.7,
+     "M11": 0.7,
+     "M12": 0.7,
+     "M13": 0.7,
+     "M14": 0.7,
+     "M15": 0.7,
+     "M18": 0.7,
+     "M19": 0.7,
+     "M20": 0.7,
+     "M21": 0.7,
+     "M22": 0.7,
+     "M23": 0.7,
+     "M24": 0.7,
+     "M25": 0.7,
+     "M26": 0.7
+    },
+    "rotated": [],
+    "rotated_kw": 0.0,
+    "shortfall_kw": 0.0,
+    "grid_kw": 16.4257,
+    "soc_after": 9.663768
+   }
+  },
+  {
+   "connections": [
+    {
+     "id": "M00",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M01",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M02",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M03",
+     "kind": "home",
+     "medical": true
+    },
+    {
+     "id": "M04",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M05",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M06",
+     "kind": "shop",
+     "medical": false
+    },
+    {
+     "id": "M07",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M08",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M09",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M10",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M11",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M12",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M13",
+     "kind": "shop",
+     "medical": false
+    },
+    {
+     "id": "M14",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M15",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M16",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M17",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M18",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M19",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M20",
+     "kind": "shop",
+     "medical": false
+    },
+    {
+     "id": "M21",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M22",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M23",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M24",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M25",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M26",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M27",
+     "kind": "shop",
+     "medical": false
+    },
+    {
+     "id": "M28",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M29",
+     "kind": "home",
+     "medical": false
+    }
+   ],
+   "loads": {
+    "M00": 2.3483,
+    "M01": 1.9003,
+    "M02": 2.3952,
+    "M03": 2.3704,
+    "M04": 1.314,
+    "M05": 0.6173,
+    "M06": 0.9534,
+    "M07": 2.2449,
+    "M08": 1.728,
+    "M09": 0.468,
+    "M10": 1.6531,
+    "M11": 2.2149,
+    "M12": 0.8057,
+    "M13": 0.209,
+    "M14": 1.7787,
+    "M15": 0.3619,
+    "M16": 2.4497,
+    "M17": 1.2154,
+    "M18": 1.033,
+    "M19": 2.0586,
+    "M20": 2.4965,
+    "M21": 2.0944,
+    "M22": 2.4611,
+    "M23": 0.9412,
+    "M24": 0.4133,
+    "M25": 0.737,
+    "M26": 0.533,
+    "M27": 0.2754,
+    "M28": 1.7064,
+    "M29": 1.3123
+   },
+   "deferrables": [
+    {
+     "id": "EV-BAY",
+     "kw": 3.0
+    },
+    {
+     "id": "PUMPS",
+     "kw": 1.5
+    }
+   ],
+   "critical_kw": 1.0,
+   "allocation_kw": 18.9503,
+   "battery": {
+    "max_kw": 5.0,
+    "usable_kwh": 96.0,
+    "soc_kwh": 96.0
+   },
+   "battery_limit_kw": 0.5,
+   "dt_h": 0.016666666666666666,
+   "expected": {
+    "demand_kw": 48.5904,
+    "allocation_kw": 18.9503,
+    "need_kw": 29.6401,
+    "battery_kw": 0.5,
+    "deferrable_kw": 4.5,
+    "paused": [
+     "EV-BAY",
+     "PUMPS"
+    ],
+    "cap_level_kw": 0.65,
+    "capped_kw": 25.2625,
+    "caps": {
+     "M00": 0.65,
+     "M01": 0.65,
+     "M02": 0.65,
+     "M03": 0.65,
+     "M04": 0.65,
+     "M06": 0.65,
+     "M07": 0.65,
+     "M08": 0.65,
+     "M10": 0.65,
+     "M11": 0.65,
+     "M12": 0.65,
+     "M14": 0.65,
+     "M16": 0.65,
+     "M17": 0.65,
+     "M18": 0.65,
+     "M19": 0.65,
+     "M20": 0.65,
+     "M21": 0.65,
+     "M22": 0.65,
+     "M23": 0.65,
+     "M25": 0.65,
+     "M28": 0.65,
+     "M29": 0.65
+    },
+    "rotated": [],
+    "rotated_kw": 0.0,
+    "shortfall_kw": 0.0,
+    "grid_kw": 18.3279,
+    "soc_after": 95.990942
+   }
+  },
+  {
+   "connections": [
+    {
+     "id": "M00",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M01",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M02",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M03",
+     "kind": "home",
+     "medical": true
+    },
+    {
+     "id": "M04",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M05",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M06",
+     "kind": "shop",
+     "medical": false
+    },
+    {
+     "id": "M07",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M08",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M09",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M10",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M11",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M12",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M13",
+     "kind": "shop",
+     "medical": false
+    },
+    {
+     "id": "M14",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M15",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M16",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M17",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M18",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M19",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M20",
+     "kind": "shop",
+     "medical": false
+    },
+    {
+     "id": "M21",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M22",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M23",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M24",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M25",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M26",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M27",
+     "kind": "shop",
+     "medical": false
+    },
+    {
+     "id": "M28",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M29",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M30",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M31",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M32",
+     "kind": "home",
+     "medical": false
+    }
+   ],
+   "loads": {
+    "M00": 0.4909,
+    "M01": 1.8816,
+    "M02": 1.0656,
+    "M03": 1.1165,
+    "M04": 1.293,
+    "M05": 0.3292,
+    "M06": 2.016,
+    "M07": 1.5,
+    "M08": 0.6421,
+    "M09": 0.8628,
+    "M10": 0.162,
+    "M11": 0.2784,
+    "M12": 0.2458,
+    "M13": 1.4434,
+    "M14": 2.1543,
+    "M15": 1.4559,
+    "M16": 2.1759,
+    "M17": 1.1593,
+    "M18": 0.9125,
+    "M19": 2.1975,
+    "M20": 1.4208,
+    "M21": 2.1823,
+    "M22": 0.5964,
+    "M23": 1.1901,
+    "M24": 1.602,
+    "M25": 0.3543,
+    "M26": 1.4407,
+    "M27": 0.2233,
+    "M28": 1.6721,
+    "M29": 1.8402,
+    "M30": 1.3336,
+    "M31": 0.6725,
+    "M32": 0.9444
+   },
+   "deferrables": [],
+   "critical_kw": 1.0,
+   "allocation_kw": 12.7537,
+   "battery": {
+    "max_kw": 5.0,
+    "usable_kwh": 96.0,
+    "soc_kwh": 30.0
+   },
+   "battery_limit_kw": null,
+   "dt_h": 0.016666666666666666,
+   "expected": {
+    "demand_kw": 39.8554,
+    "allocation_kw": 12.7537,
+    "need_kw": 27.1017,
+    "battery_kw": 5.0,
+    "deferrable_kw": 0.0,
+    "paused": [],
+    "cap_level_kw": 0.55,
+    "capped_kw": 22.4215,
+    "caps": {
+     "M01": 0.55,
+     "M02": 0.55,
+     "M03": 0.6,
+     "M04": 0.55,
+     "M06": 0.55,
+     "M07": 0.55,
+     "M08": 0.55,
+     "M09": 0.55,
+     "M13": 0.55,
+     "M14": 0.55,
+     "M15": 0.55,
+     "M16": 0.55,
+     "M17": 0.55,
+     "M18": 0.55,
+     "M19": 0.55,
+     "M20": 0.55,
+     "M21": 0.55,
+     "M22": 0.55,
+     "M23": 0.55,
+     "M24": 0.55,
+     "M26": 0.55,
+     "M28": 0.55,
+     "M29": 0.55,
+     "M30": 0.55,
+     "M31": 0.55,
+     "M32": 0.55
+    },
+    "rotated": [],
+    "rotated_kw": 0.0,
+    "shortfall_kw": 0.0,
+    "grid_kw": 12.4339,
+    "soc_after": 29.90942
+   }
+  },
+  {
+   "connections": [
+    {
+     "id": "M00",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M01",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M02",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M03",
+     "kind": "home",
+     "medical": true
+    },
+    {
+     "id": "M04",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M05",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M06",
+     "kind": "shop",
+     "medical": false
+    },
+    {
+     "id": "M07",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M08",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M09",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M10",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M11",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M12",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M13",
+     "kind": "shop",
+     "medical": false
+    },
+    {
+     "id": "M14",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M15",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M16",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M17",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M18",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M19",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M20",
+     "kind": "shop",
+     "medical": false
+    },
+    {
+     "id": "M21",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M22",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M23",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M24",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M25",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M26",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M27",
+     "kind": "shop",
+     "medical": false
+    },
+    {
+     "id": "M28",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M29",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M30",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M31",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M32",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M33",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M34",
+     "kind": "shop",
+     "medical": false
+    },
+    {
+     "id": "M35",
+     "kind": "home",
+     "medical": false
+    }
+   ],
+   "loads": {
+    "M00": 1.332,
+    "M01": 1.05,
+    "M02": 1.8493,
+    "M03": 1.3551,
+    "M04": 2.2596,
+    "M05": 2.0946,
+    "M06": 1.6296,
+    "M07": 1.3234,
+    "M08": 1.3422,
+    "M09": 2.226,
+    "M10": 0.7325,
+    "M11": 0.6467,
+    "M12": 1.0022,
+    "M13": 2.4329,
+    "M14": 1.1286,
+    "M15": 1.4423,
+    "M16": 1.911,
+    "M17": 2.1708,
+    "M18": 1.8205,
+    "M19": 2.4728,
+    "M20": 0.1366,
+    "M21": 0.275,
+    "M22": 1.6711,
+    "M23": 1.9382,
+    "M24": 2.1042,
+    "M25": 1.1843,
+    "M26": 0.9217,
+    "M27": 1.3465,
+    "M28": 0.4211,
+    "M29": 0.5061,
+    "M30": 1.3111,
+    "M31": 0.8473,
+    "M32": 1.423,
+    "M33": 0.2368,
+    "M34": 1.9849,
+    "M35": 0.3564
+   },
+   "deferrables": [
+    {
+     "id": "EV-BAY",
+     "kw": 3.0
+    },
+    {
+     "id": "PUMPS",
+     "kw": 1.5
+    }
+   ],
+   "critical_kw": 1.0,
+   "allocation_kw": 13.5966,
+   "battery": {
+    "max_kw": 5.0,
+    "usable_kwh": 96.0,
+    "soc_kwh": 10.0
+   },
+   "battery_limit_kw": 2.0,
+   "dt_h": 0.016666666666666666,
+   "expected": {
+    "demand_kw": 54.3864,
+    "allocation_kw": 13.5966,
+    "need_kw": 40.7898,
+    "battery_kw": 2.0,
+    "deferrable_kw": 4.5,
+    "paused": [
+     "EV-BAY",
+     "PUMPS"
+    ],
+    "cap_level_kw": 0.4,
+    "capped_kw": 34.4816,
+    "caps": {
+     "M00": 0.4,
+     "M01": 0.4,
+     "M02": 0.4,
+     "M03": 0.6,
+     "M04": 0.4,
+     "M05": 0.4,
+     "M06": 0.5,
+     "M07": 0.4,
+     "M08": 0.4,
+     "M09": 0.4,
+     "M10": 0.4,
+     "M11": 0.4,
+     "M12": 0.4,
+     "M13": 0.5,
+     "M14": 0.4,
+     "M15": 0.4,
+     "M16": 0.4,
+     "M17": 0.4,
+     "M18": 0.4,
+     "M19": 0.4,
+     "M22": 0.4,
+     "M23": 0.4,
+     "M24": 0.4,
+     "M25": 0.4,
+     "M26": 0.4,
+     "M27": 0.5,
+     "M28": 0.4,
+     "M29": 0.4,
+     "M30": 0.4,
+     "M31": 0.4,
+     "M32": 0.4,
+     "M34": 0.5
+    },
+    "rotated": [],
+    "rotated_kw": 0.0,
+    "shortfall_kw": 0.0,
+    "grid_kw": 13.4048,
+    "soc_after": 9.963768
+   }
+  },
+  {
+   "connections": [
+    {
+     "id": "M00",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M01",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M02",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M03",
+     "kind": "home",
+     "medical": true
+    },
+    {
+     "id": "M04",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M05",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M06",
+     "kind": "shop",
+     "medical": false
+    },
+    {
+     "id": "M07",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M08",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M09",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M10",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M11",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M12",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M13",
+     "kind": "shop",
+     "medical": false
+    },
+    {
+     "id": "M14",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M15",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M16",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M17",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M18",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M19",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M20",
+     "kind": "shop",
+     "medical": false
+    },
+    {
+     "id": "M21",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M22",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M23",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M24",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M25",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M26",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M27",
+     "kind": "shop",
+     "medical": false
+    },
+    {
+     "id": "M28",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M29",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M30",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M31",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M32",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M33",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M34",
+     "kind": "shop",
+     "medical": false
+    },
+    {
+     "id": "M35",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M36",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M37",
+     "kind": "home",
+     "medical": false
+    },
+    {
+     "id": "M38",
+     "kind": "home",
+     "medical": false
+    }
+   ],
+   "loads": {
+    "M00": 1.5444,
+    "M01": 1.3378,
+    "M02": 1.7298,
+    "M03": 0.8365,
+    "M04": 0.4808,
+    "M05": 1.1615,
+    "M06": 1.6687,
+    "M07": 1.8893,
+    "M08": 1.4697,
+    "M09": 0.8871,
+    "M10": 1.3685,
+    "M11": 0.221,
+    "M12": 1.4093,
+    "M13": 1.0623,
+    "M14": 0.467,
+    "M15": 0.6839,
+    "M16": 0.459,
+    "M17": 1.5735,
+    "M18": 0.2257,
+    "M19": 2.1613,
+    "M20": 0.3244,
+    "M21": 1.4162,
+    "M22": 1.0454,
+    "M23": 0.211,
+    "M24": 2.1628,
+    "M25": 0.1286,
+    "M26": 1.9259,
+    "M27": 2.0422,
+    "M28": 0.8587,
+    "M29": 2.044,
+    "M30": 1.6024,
+    "M31": 2.4794,
+    "M32": 0.9688,
+    "M33": 0.4761,
+    "M34": 2.1732,
+    "M35": 0.4501,
+    "M36": 0.6837,
+    "M37": 1.825,
+    "M38": 0.7065
+   },
+   "deferrables": [],
+   "critical_kw": 1.0,
+   "allocation_kw": 8.4891,
+   "battery": {
+    "max_kw": 5.0,
+    "usable_kwh": 96.0,
+    "soc_kwh": 9.7
+   },
+   "battery_limit_kw": 0.5,
+   "dt_h": 0.016666666666666666,
+   "expected": {
+    "demand_kw": 47.1615,
+    "allocation_kw": 8.4891,
+    "need_kw": 38.6724,
+    "battery_kw": 0.5,
+    "deferrable_kw": 0.0,
+    "paused": [],
+    "cap_level_kw": 0.0,
+    "capped_kw": 35.2008,
+    "caps": {
+     "M00": 0.25,
+     "M01": 0.25,
+     "M02": 0.25,
+     "M03": 0.6,
+     "M04": 0.25,
+     "M05": 0.25,
+     "M06": 0.5,
+     "M07": 0.25,
+     "M08": 0.25,
+     "M09": 0.25,
+     "M10": 0.25,
+     "M12": 0.25,
+     "M13": 0.5,
+     "M14": 0.25,
+     "M15": 0.25,
+     "M16": 0.25,
+     "M17": 0.25,
+     "M19": 0.25,
+     "M21": 0.25,
+     "M22": 0.25,
+     "M24": 0.25,
+     "M26": 0.25,
+     "M27": 0.5,
+     "M28": 0.25,
+     "M29": 0.25,
+     "M30": 0.25,
+     "M31": 0.25,
+     "M32": 0.25,
+     "M33": 0.25,
+     "M34": 0.5,
+     "M35": 0.25,
+     "M36": 0.25,
+     "M37": 0.25,
+     "M38": 0.25
+    },
+    "rotated": [
+     "M00",
+     "M01",
+     "M02",
+     "M04",
+     "M05",
+     "M07",
+     "M08",
+     "M09",
+     "M10",
+     "M11",
+     "M12",
+     "M14",
+     "M15"
+    ],
+    "rotated_kw": 3.221,
+    "shortfall_kw": 0.0,
+    "grid_kw": 8.2397,
+    "soc_after": 9.690942
+   }
+  }
+ ],
+ "signatures": [
+  {
+   "jwk": {
+    "kty": "EC",
+    "crv": "P-256",
+    "x": "4XQpbXiaMXf-ne44GOd_Fd1lJCCWByUBsb82cFo8LaA",
+    "y": "RJNZAJyWH8JRr1yhh_GSmVLEA6jvl1ATrm9Mt_6KJKw"
+   },
+   "payload": {
+    "type": "flex_request",
+    "id": "FR-20261202-DT114-1",
+    "dt": "DT-114",
+    "date": "2026-12-02",
+    "reduce_w": 75000,
+    "from_min": 1080,
+    "until_min": 1200,
+    "floor_w": 250,
+    "allow_rotation": true,
+    "issued_at_min": 1065,
+    "nonce": "0123456789abcdef"
+   },
+   "sig": "WYGAAWzriCA4KsD3HxO1KKyK1xU6pwWo08c5h9J14CE1M3OhZVjrMHcnq9Q46U5LBEATaXWreEb5Wfk8xoJHXg",
+   "valid": true
+  },
+  {
+   "jwk": {
+    "kty": "EC",
+    "crv": "P-256",
+    "x": "4XQpbXiaMXf-ne44GOd_Fd1lJCCWByUBsb82cFo8LaA",
+    "y": "RJNZAJyWH8JRr1yhh_GSmVLEA6jvl1ATrm9Mt_6KJKw"
+   },
+   "payload": {
+    "type": "flex_request",
+    "id": "FR-20261202-DT114-1",
+    "dt": "DT-114",
+    "date": "2026-12-02",
+    "reduce_w": 76000,
+    "from_min": 1080,
+    "until_min": 1200,
+    "floor_w": 250,
+    "allow_rotation": true,
+    "issued_at_min": 1065,
+    "nonce": "0123456789abcdef"
+   },
+   "sig": "WYGAAWzriCA4KsD3HxO1KKyK1xU6pwWo08c5h9J14CE1M3OhZVjrMHcnq9Q46U5LBEATaXWreEb5Wfk8xoJHXg",
+   "valid": false
+  }
+ ],
+ "canonical": {
+  "payload": {
+   "type": "flex_request",
+   "id": "FR-20261202-DT114-1",
+   "dt": "DT-114",
+   "date": "2026-12-02",
+   "reduce_w": 75000,
+   "from_min": 1080,
+   "until_min": 1200,
+   "floor_w": 250,
+   "allow_rotation": true,
+   "issued_at_min": 1065,
+   "nonce": "0123456789abcdef"
+  },
+  "text": "{\"allow_rotation\":true,\"date\":\"2026-12-02\",\"dt\":\"DT-114\",\"floor_w\":250,\"from_min\":1080,\"id\":\"FR-20261202-DT114-1\",\"issued_at_min\":1065,\"nonce\":\"0123456789abcdef\",\"reduce_w\":75000,\"type\":\"flex_request\",\"until_min\":1200}"
+ },
+ "ledger": {
+  "entries": [
+   {
+    "seq": 0,
+    "t": "18:00",
+    "kind": "cap_set",
+    "data": {
+     "cap_w": 800,
+     "meters": {
+      "ACCEPTED": 280
+     }
+    },
+    "prev": "0000000000000000000000000000000000000000000000000000000000000000",
+    "hash": "7e093b7cec5f24b767ad80c5a17d7963845a216396f40524405f3e5c3721a20a"
+   },
+   {
+    "seq": 1,
+    "t": "18:10",
+    "kind": "cap_set",
+    "data": {
+     "cap_w": 950,
+     "meters": {
+      "ACCEPTED": 280
+     }
+    },
+    "prev": "7e093b7cec5f24b767ad80c5a17d7963845a216396f40524405f3e5c3721a20a",
+    "hash": "9d4ef7cbd2191cd767cd71514b9ecbc59a0825a309ad7b3a83f49cfde0e973c4"
+   },
+   {
+    "seq": 2,
+    "t": "20:00",
+    "kind": "event_complete",
+    "data": {
+     "id": "FR-20261202-DT114-1",
+     "note": "ಸರಿ / சரி / ठीक"
+    },
+    "prev": "9d4ef7cbd2191cd767cd71514b9ecbc59a0825a309ad7b3a83f49cfde0e973c4",
+    "hash": "57f562f4b5821a741dac691d1285506cfab5c6bd3016607a4df480e7fcd73dbb"
+   }
+  ],
+  "valid": true
+ },
+ "scenario": {
+  "seed": 2026,
+  "first_home": [
+   0.10960747938139409,
+   0.10960843612830573,
+   0.10960943936367622,
+   0.10961049073392244,
+   0.10961159196363301
+  ],
+  "first_shop": [
+   0.9440064905172583,
+   0.9508860493667513,
+   0.9577638986382632,
+   0.9646383120934094,
+   0.9715075459173246
+  ],
+  "total_at_2000": 184.2916377133602,
+  "responsive_count_50pct": 117
+ },
+ "evening_75kw": {
+  "transformer": "DT-114",
+  "connections": 280,
+  "deficit_kw": 75.0,
+  "window": "18:00-20:00",
+  "baseline_feeder_trip": {
+   "meters_dark": 280,
+   "zero_power_connection_hours": 560.0
+  },
+  "neverdark": {
+   "zero_power_connection_hours": 0.0,
+   "max_meters_zero_at_once": 0,
+   "max_meters_capped_at_once": 26,
+   "lowest_cap_w": 800,
+   "energy_from_battery_kwh": 79.5,
+   "energy_from_deferrable_kwh": 29.7,
+   "energy_from_caps_kwh": 6.6,
+   "energy_from_rotation_kwh": 0.0,
+   "energy_preshifted_kwh": 35.6,
+   "avg_kw": {
+    "preshift": 17.8,
+    "battery": 39.7,
+    "deferrable": 14.9,
+    "caps": 3.3
+   },
+   "max_shortfall_kw": 0.0,
+   "battery_soc_end_kwh": 9.6
+  },
+  "settlement": {
+   "meters": 280,
+   "meters_ever_zero": 0,
+   "zero_power_meter_minutes": 0,
+   "least_served_home_pct": 95,
+   "median_served_home_pct": 100,
+   "gini_served_share_x1000": 0,
+   "flex_credits_paise": 14227,
+   "refunds_paise": 0,
+   "homes_earning_credits": 117,
+   "receipts_sha256": "54153b02fed7dd3637f98c62c04cd00130cd809701e377b18cab3051a8f0bdd4"
+  },
+  "ledger": {
+   "entries": 17,
+   "chain_valid": true,
+   "head": "ccf39f1a4fdad26260ec54046bc19f0df11711b42f5efe2db9604da4e761b0e1"
+  },
+  "key_2_missing_refused_with": [
+   "key 2 (Energy Sakhi) signature missing or invalid"
+  ]
+ }
+}

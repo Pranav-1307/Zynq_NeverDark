@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>NeverDark Phase 2 Deck</title>
+<style>
+@page { size: 1920px 1080px; margin: 0; }
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #e5e7eb; }
+body { font-family: Carlito, Calibri, "Inter", sans-serif; color: #1f2937; }
+.slide { width: 1920px; height: 1080px; position: relative; background: #fff; overflow: hidden; page-break-after: always; break-after: page; }
+.frame { position: absolute; inset: 36px; border: 2px solid #d1d5db; }
+.eyebrow { position: absolute; left: 86px; top: 52px; font-size: 21px; font-weight: 700; letter-spacing: .16em; color: #0f766e; }
+.eyebrow b { margin-right: 22px; }
+.brand { position: absolute; right: 88px; top: 54px; font-size: 22px; font-weight: 700; color: #0f766e; }
+h1.t { position: absolute; left: 86px; top: 96px; margin: 0; font-size: 46px; font-weight: 700; color: #1f2937; letter-spacing: -.005em; }
+.foot { position: absolute; left: 86px; right: 88px; bottom: 58px; display: flex; justify-content: space-between; font-size: 18px; color: #475569; border-top: 2px solid #e5e7eb; padding-top: 10px; }
+.body { position: absolute; left: 86px; right: 88px; top: 190px; bottom: 110px; }
+.teal { color: #0f766e; } .amber { color: #b45309; } .red { color: #dc2626; } .muted { color: #64748b; }
+.h3 { font-size: 27px; font-weight: 700; color: #0f766e; margin: 0 0 12px; }
+.card { border: 2px solid #e2e8f0; border-radius: 14px; padding: 22px 24px; background: #fff; }
+.card.tint { background: #f0fdfa; border-color: #99d5cb; }
+.card.warm { background: #fffbeb; border-color: #fcd34d; }
+p, li { font-size: 23px; line-height: 1.32; margin: 0; }
+ul { margin: 0; padding-left: 26px; } li { margin: 6px 0; }
+.shot { border: 2px solid #cbd5e1; border-radius: 12px; box-shadow: 0 8px 24px rgba(15,23,42,.10); display: block; width: 100%; height: auto; }
+.cap { font-size: 21px; color: #475569; margin-top: 8px; }
+.kpi { font-size: 56px; font-weight: 700; line-height: 1; }
+.kpil { font-size: 20px; color: #475569; margin-top: 6px; line-height: 1.25; }
+.grid { display: grid; gap: 24px; }
+.pill { display: inline-block; font-size: 19px; font-weight: 700; padding: 5px 14px; border-radius: 999px; background: #ccfbf1; color: #115e59; }
+.pill.red { background: #fee2e2; color: #b91c1c; }
+table { border-collapse: collapse; width: 100%; font-size: 21px; }
+th { text-align: left; font-size: 18px; color: #0f766e; text-transform: uppercase; letter-spacing: .06em; padding: 8px 10px; border-bottom: 2px solid #99d5cb; }
+td { padding: 9px 10px; border-bottom: 1px solid #e5e7eb; vertical-align: top; }
+td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; }
+.num { width: 44px; height: 44px; border-radius: 50%; background: #0f766e; color: #fff; display: inline-grid; place-items: center; font-weight: 700; font-size: 24px; flex: none; }
+.row { display: flex; gap: 16px; align-items: flex-start; }
+.orig { position: absolute; inset: 0; width: 1920px; height: 1080px; }
+.patch { position: absolute; background: #fff; }
+.mono { font-family: "DejaVu Sans Mono", monospace; font-size: 18px; }
+</style></head><body>
+
+<!-- 1 TITLE -->
+<section class="slide">
+  <div class="frame"></div>
+  <div style="position:absolute;left:100px;top:110px;font-size:22px;font-weight:700;letter-spacing:.18em;color:#0f766e">SCHNEIDER ELECTRIC HACKATHON 2026 &nbsp;|&nbsp; GRID RELIABILITY &nbsp;|&nbsp; CHALLENGE 3 &nbsp;|&nbsp; PHASE 2</div>
+  <div style="position:absolute;left:100px;top:170px;font-size:118px;font-weight:700;color:#0f766e;line-height:1">NeverDark</div>
+  <div style="position:absolute;left:104px;top:300px;font-size:46px;font-weight:700;color:#d97706">Dim, Don't Drop</div>
+  <div style="position:absolute;left:104px;top:362px;width:820px;font-size:31px;line-height:1.3;color:#334155">Transformer-level flexibility that keeps every home powered through renewable gaps, now as <b>working software</b>.</div>
+  <div style="position:absolute;left:104px;top:480px;width:820px" class="grid">
+    <div class="row" style="align-items:center"><span class="pill">Prototype stage: Working Software</span><span class="pill" style="background:#fef3c7;color:#92400e">29 automated tests passing</span></div>
+    <div class="card tint" style="margin-top:6px">
+      <p style="font-size:22px"><b>Live demo:</b> <span class="teal">pranav-1307.github.io/Zynq_NeverDark</span></p>
+      <p style="font-size:22px;margin-top:6px"><b>Code:</b> <span class="teal">github.com/Pranav-1307/Zynq_NeverDark</span> &nbsp;(07_Prototype)</p>
+    </div>
+  </div>
+  <div style="position:absolute;left:104px;top:760px;width:820px;background:#f1f5f9;border-radius:12px;padding:22px 26px">
+    <p style="font-size:22px"><b>Team name:</b> Zynq</p>
+    <p style="font-size:22px"><b>Members:</b> Pranav D, Prithiksha K S, Rithanyaa R, Sachin Sivesh R K</p>
+    <p style="font-size:22px"><b>Institution:</b> PSG Institute of Technology and Applied Research</p>
+  </div>
+  <div style="position:absolute;left:990px;top:150px;width:850px">
+    <img class="shot" src="../../08_Phase2_Submission/screenshots/05a_transformer_live.png" alt="">
+    <div class="grid" style="grid-template-columns:repeat(3,1fr);margin-top:26px;gap:18px">
+      <div class="card"><div class="kpi teal">0 <span style="font-size:28px" class="red"><s>280</s></span></div><div class="kpil">homes at zero power in a 75 kW deficit (vs feeder trip)</div></div>
+      <div class="card"><div class="kpi teal">99.9%</div><div class="kpil">fewer zero-power hours in deficits, one-year simulation</div></div>
+      <div class="card"><div class="kpi teal">250 W</div><div class="kpil">lifeline per home, enforced in meter firmware</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 2 PROBLEM (round 1) -->
+<section class="slide">
+  <img class="orig" src="orig/r1-02.jpg" alt="">
+  <div class="patch" style="left:80px;top:52px;width:40px;height:34px"></div><div style="position:absolute;left:86px;top:50px;font-size:26px;font-weight:700;letter-spacing:.16em;color:#0f766e">02</div>
+  <div class="patch" style="left:1790px;top:982px;width:56px;height:40px"></div><div style="position:absolute;right:90px;top:986px;font-size:22px;color:#334155">2</div>
+</section>
+
+<!-- 3 WHAT WE BUILT -->
+<section class="slide">
+  <div class="frame"></div><div class="eyebrow"><b>03</b>WHAT WE BUILT IN PHASE 2</div><div class="brand">NeverDark</div>
+  <h1 class="t">From concept to working software you can try</h1>
+  <div class="body grid" style="grid-template-columns:1.25fr 1fr;gap:34px">
+    <div class="grid" style="gap:18px;align-content:start">
+      <div class="card tint row"><span class="num">1</span><div><p><b>Edge controller (Python)</b>: the software for the transformer pole. Two-key verification and local policy, the minute-by-minute dispatch engine, signed commands to meters, a hash-chained log, and settlement. It runs the whole evening offline once armed.</p></div></div>
+      <div class="card tint row"><span class="num">2</span><div><p><b>Meter firmware emulator</b>: the 250 W lifeline lives in the meter. It rejects caps below the lifeline, unsigned or replayed commands, windows over 4 h and rotation turns for Medical Priority homes.</p></div></div>
+      <div class="card tint row"><span class="num">3</span><div><p><b>Control room web app</b>, with 7 working views: forecast and advisory, DISCOM, Energy Sakhi co-sign, transformer live, household (Mood Light, SMS, IVR), outage mode, settle and audit. Plus a security lab.</p></div></div>
+      <div class="card tint row"><span class="num">4</span><div><p><b>Proof</b>: 22 Python tests and 7 cross-language tests. The browser reproduces the Python controller exactly, down to the same SHA-256 of every receipt. CI runs on every push.</p></div></div>
+    </div>
+    <div>
+      <p class="h3">Phase 1 → Phase 2</p>
+      <table>
+        <tr><th>Round 1 (concept)</th><th>Phase 2 (built)</th></tr>
+        <tr><td>Dispatch order on a slide</td><td><b>Dispatch engine</b>: bisection water-filling, 50 W cap steps, fair 15-min turns</td></tr>
+        <tr><td>"Two-key commands"</td><td><b>Real ECDSA P-256</b> signing, nonce, rate limit and rating checks</td></tr>
+        <tr><td>"Firmware floor"</td><td><b>Firmware rules</b> enforced and attack-tested</td></tr>
+        <tr><td>"Hash-chained log"</td><td><b>SHA-256 ledger</b>; any edit is detected</td></tr>
+        <tr><td>UI wireframes</td><td><b>Interactive app</b>, runs in any browser</td></tr>
+        <tr><td>Simulation only</td><td>Simulation + <b>forecaster</b> (4.7% evening MAPE) + <b>settlement</b></td></tr>
+      </table>
+      <div class="card warm" style="margin-top:22px"><p style="font-size:21px">All data is <b>synthetic</b>, generated from published Indian load shapes with a fixed seed. A DISCOM pilot swaps in transformer-meter and RDSS smart-meter data.</p></div>
+    </div>
+  </div>
+  <div class="foot"><span>Schneider Electric Hackathon | Grid Reliability — Renewable Intermittency</span><span>3</span></div>
+</section>
+
+<!-- 4 OPERATING PROCESS (round 1) -->
+<section class="slide">
+  <img class="orig" src="orig/r1-03.jpg" alt="">
+  <div class="patch" style="left:80px;top:52px;width:40px;height:34px"></div><div style="position:absolute;left:86px;top:50px;font-size:26px;font-weight:700;letter-spacing:.16em;color:#0f766e">04</div>
+  <div class="patch" style="left:1790px;top:982px;width:56px;height:40px"></div><div style="position:absolute;right:90px;top:986px;font-size:22px;color:#334155">4</div>
+</section>
+
+<!-- 5 ARCHITECTURE -->
+<section class="slide">
+  <div class="frame"></div><div class="eyebrow"><b>05</b>PROTOTYPE ARCHITECTURE</div><div class="brand">NeverDark</div>
+  <h1 class="t">One algorithm, two runtimes, checked against each other</h1>
+  <div class="body" style="display:grid;grid-template-columns:1290px 1fr;gap:30px">
+    <img src="../../02_Architecture/phase2/NeverDark_Prototype_Architecture.png" style="width:1290px;height:auto;border:2px solid #e2e8f0;border-radius:10px" alt="">
+    <div>
+      <p class="h3">Technologies</p>
+      <ul style="padding-left:22px">
+        <li><b>Edge controller:</b> Python 3, NumPy, <i>cryptography</i> (ECDSA P-256), pytest</li>
+        <li><b>Control room:</b> plain JavaScript (ES modules), SVG charts, Web Crypto API. No build step, works offline</li>
+        <li><b>Simulation:</b> Python, pandas, Matplotlib, 8,760 h at 15-min steps</li>
+        <li><b>Forecast:</b> least squares on time, weather and day type</li>
+        <li><b>DevOps:</b> GitHub Actions CI, GitHub Pages hosting</li>
+        <li><b>Hardware (pilot):</b> RDSS prepaid meters' load-limit relay, second-life LFP, 50 kW inverter</li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot"><span>Schneider Electric Hackathon | Grid Reliability — Renewable Intermittency</span><span>5</span></div>
+</section>
+
+<!-- 6 DISPATCH LOGIC (round 1) -->
+<section class="slide">
+  <img class="orig" src="orig/r1-04.jpg" alt="">
+  <div class="patch" style="left:80px;top:52px;width:40px;height:34px"></div><div style="position:absolute;left:86px;top:50px;font-size:26px;font-weight:700;letter-spacing:.16em;color:#0f766e">06</div>
+  <div class="patch" style="left:1790px;top:982px;width:56px;height:40px"></div><div style="position:absolute;right:90px;top:986px;font-size:22px;color:#334155">6</div>
+</section>
+
+<!-- 7 PROTOTYPE 1 -->
+<section class="slide">
+  <div class="frame"></div><div class="eyebrow"><b>07</b>PROTOTYPE · 17:45–17:50</div><div class="brand">NeverDark</div>
+  <h1 class="t">Flex instead of shed: split, sign with key 1, co-sign with key 2</h1>
+  <div class="body grid" style="grid-template-columns:1fr 1fr;gap:30px">
+    <div><img class="shot" src="../../08_Phase2_Submission/screenshots/03_discom_flex_request.png" alt="">
+      <p class="cap"><b>DISCOM control room.</b> The feeder's 330 kW cut is split across 6 transformers by verified flexibility. DT-114 gets 75 kW. The request is signed in the browser with key 1, and the "trip the feeder" comparison is one click away.</p></div>
+    <div><img class="shot" src="../../08_Phase2_Submission/screenshots/04b_energy_sakhi_cosigned.png" alt="">
+      <p class="cap"><b>Energy Sakhi app.</b> The local operator sees a policy checklist (floor, rating, window, rate limit, Medical Priority) evaluated live, then co-signs with key 2. Only then does the edge controller arm the plan.</p></div>
+  </div>
+  <div class="foot"><span>Schneider Electric Hackathon | Grid Reliability — Renewable Intermittency</span><span>7</span></div>
+</section>
+
+<!-- 8 PROTOTYPE 2 -->
+<section class="slide">
+  <div class="frame"></div><div class="eyebrow"><b>08</b>PROTOTYPE · 18:00–20:00</div><div class="brand">NeverDark</div>
+  <h1 class="t">DT-114 live: a 75 kW shortfall, and no home goes dark</h1>
+  <div class="body" style="display:grid;grid-template-columns:1080px 1fr;gap:34px">
+    <div><img class="shot" src="../../08_Phase2_Submission/screenshots/05a_transformer_live.png" alt="">
+      <p class="cap">Every minute: battery → deferrable loads → one common soft cap in 50 W steps → never below the lifeline. The sliders recompute the whole evening in the browser: deficit size, advisory response, battery on or off (NeverDark Lite), cloud-link loss.</p></div>
+    <div class="grid" style="gap:16px;align-content:start">
+      <div class="card"><div class="kpi teal">0 <span class="red" style="font-size:30px"><s>560</s></span></div><div class="kpil">zero-power connection-hours (feeder trip: 280 homes × 2 h)</div></div>
+      <div class="card"><p style="font-size:22px"><b>How the 75 kW was covered</b> (average kW)</p>
+        <table style="font-size:21px;margin-top:6px"><tr><td>Load moved to the afternoon</td><td class="n">17.8</td></tr><tr><td>Hub battery</td><td class="n">39.7</td></tr><tr><td>E-rickshaw bay + pumps paused</td><td class="n">14.9</td></tr><tr><td>Soft cap (800 W → 2,150 W)</td><td class="n">3.3</td></tr></table></div>
+      <div class="card"><div class="kpi teal">95%</div><div class="kpil">of its demand served to the least-served home. Median 100%.</div></div>
+      <div class="card tint"><p style="font-size:21px">Cut the cloud link at 19:00: the result is <b>identical</b>. The armed plan finishes on the pole.</p></div>
+    </div>
+  </div>
+  <div class="foot"><span>Schneider Electric Hackathon | Grid Reliability — Renewable Intermittency</span><span>8</span></div>
+</section>
+
+<!-- 9 PROTOTYPE 3 -->
+<section class="slide">
+  <div class="frame"></div><div class="eyebrow"><b>09</b>PROTOTYPE · HOUSEHOLDS AND FAULTS</div><div class="brand">NeverDark</div>
+  <h1 class="t">No smartphone needed, and the critical circuit stays on in a fault</h1>
+  <div class="body grid" style="grid-template-columns:1fr 1fr;gap:30px;top:180px">
+    <div><img class="shot" src="../../08_Phase2_Submission/screenshots/06a_household_mood_light_sms_ivr.png" alt="">
+      <p class="cap"><b>Household view.</b> Pick any of 280 meters to see its real result: Mood Light colour, the meter display (use, supply, limit, floor, credits), SMS in Tamil or English as the evening unfolds, and the "Ask the Grid" voice line ("Can I run my mixer now?").</p></div>
+    <div><img class="shot" src="../../08_Phase2_Submission/screenshots/07_outage_mode.png" style="aspect-ratio:1440/900;object-fit:cover;object-position:top" alt="">
+      <p class="cap"><b>Outage mode.</b> On a feeder fault, the interlock opens (no back-feed) and the battery carries the clinic fridge, anganwadi, street lights and phone charging. Staggered restoration in 6 groups keeps the cold-load surge within the transformer rating.</p></div>
+  </div>
+  <div class="foot"><span>Schneider Electric Hackathon | Grid Reliability — Renewable Intermittency</span><span>9</span></div>
+</section>
+
+<!-- 10 SECURITY -->
+<section class="slide">
+  <div class="frame"></div><div class="eyebrow"><b>10</b>SECURITY AND TRUST, TESTED</div><div class="brand">NeverDark</div>
+  <h1 class="t">The worst an attacker can do is dim homes, never black them out</h1>
+  <div class="body" style="display:grid;grid-template-columns:1fr 820px;gap:30px">
+    <div>
+      <table>
+        <tr><th>Attack run in the prototype</th><th>Result (real code, real signatures)</th></tr>
+        <tr><td>Hacked server orders every meter to 0 W</td><td><span class="pill red">blocked</span> 280/280 meters: REJECTED_BELOW_LIFELINE</td></tr>
+        <tr><td>Stolen DISCOM login sends a request alone</td><td><span class="pill red">blocked</span> not armed: key 2 missing</td></tr>
+        <tr><td>Command signed with an attacker's key</td><td><span class="pill red">blocked</span> REJECTED_SIGNATURE</td></tr>
+        <tr><td>Replay of a genuine request</td><td><span class="pill red">blocked</span> nonce already used</td></tr>
+        <tr><td>200 kW cut on a 250 kVA transformer</td><td><span class="pill red">blocked</span> above 60% of rating</td></tr>
+        <tr><td>Rotation turn for an oxygen-concentrator home</td><td><span class="pill red">blocked</span> REJECTED_MEDICAL_PRIORITY</td></tr>
+        <tr><td>Someone edits a past cap in the log</td><td><span class="pill red">detected</span> chain breaks at that entry</td></tr>
+      </table>
+      <div class="grid" style="grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px">
+        <div class="card tint"><div class="kpi teal" style="font-size:48px">22</div><div class="kpil">Python tests: dispatch, floors, fairness, firmware, policy, end-to-end</div></div>
+        <div class="card tint"><div class="kpi teal" style="font-size:48px">7</div><div class="kpil">cross-language tests: browser = Python, same receipts hash</div></div>
+        <div class="card tint"><div class="kpi teal" style="font-size:48px">CI</div><div class="kpil">GitHub Actions runs every test on every push</div></div>
+      </div>
+    </div>
+    <div><img class="shot" src="../../08_Phase2_Submission/screenshots/08b_tamper_detected.png" alt="">
+      <p class="cap">Settle and audit: change one cap in the log and the SHA-256 chain breaks at that entry. The ward committee can verify the chain with nothing but SHA-256.</p></div>
+  </div>
+  <div class="foot"><span>Schneider Electric Hackathon | Grid Reliability — Renewable Intermittency</span><span>10</span></div>
+</section>
+
+<!-- 11 RESULTS -->
+<section class="slide">
+  <div class="frame"></div><div class="eyebrow"><b>11</b>RESULTS AND HOW WE MEASURED THEM</div><div class="brand">NeverDark</div>
+  <h1 class="t">Reliability improvement against a defined baseline: the feeder trip</h1>
+  <div class="body grid" style="grid-template-columns:1fr 1fr;gap:34px">
+    <div>
+      <p class="h3">Edge controller on DT-114, one evening (minute steps)</p>
+      <table>
+        <tr><th>Shortfall, 18:00–20:00</th><th class="n">Zero-power conn.-hours</th><th class="n">Least-served home</th></tr>
+        <tr><td>Feeder trip (baseline), any size</td><td class="n red"><b>560</b></td><td class="n red">0%</td></tr>
+        <tr><td>NeverDark, 50 kW</td><td class="n teal"><b>0</b></td><td class="n">100%</td></tr>
+        <tr><td>NeverDark, 75 kW (worked example)</td><td class="n teal"><b>0</b></td><td class="n">95%</td></tr>
+        <tr><td>NeverDark, 100 kW</td><td class="n teal"><b>0</b></td><td class="n">35%</td></tr>
+        <tr><td>NeverDark, 130 kW (very deep)</td><td class="n"><b>61</b> (−89%)</td><td class="n">18%</td></tr>
+        <tr><td>NeverDark Lite (no battery), 75 kW</td><td class="n"><b>18.5</b> (−97%)</td><td class="n">26%</td></tr>
+      </table>
+      <p class="cap" style="font-size:19px">Same synthetic loads for every row; 280 connections; reproduce with <span class="mono">python -m neverdark_edge.demo --reduce 75</span>. Forecaster: 4.7% evening MAPE on 21 held-out days.</p>
+    </div>
+    <div>
+      <p class="h3">One year, 15-minute steps, 139 deficit events</p>
+      <div class="grid" style="grid-template-columns:repeat(4,1fr);gap:12px">
+        <div class="card" style="padding:16px"><div class="kpi teal" style="font-size:40px">99.9%</div><div class="kpil" style="font-size:17px">fewer zero-power hours (21.7 → 0.01 h/conn/month)</div></div>
+        <div class="card" style="padding:16px"><div class="kpi teal" style="font-size:40px">92.9%</div><div class="kpil" style="font-size:17px">of demand served in deficits (baseline 0%)</div></div>
+        <div class="card" style="padding:16px"><div class="kpi teal" style="font-size:40px">77.7%</div><div class="kpil" style="font-size:17px">kept by the least-served home</div></div>
+        <div class="card" style="padding:16px"><div class="kpi teal" style="font-size:40px">39.5/44 h</div><div class="kpil" style="font-size:17px">critical circuit served in faults</div></div>
+      </div>
+      <img src="../../04_Simulation/results/chart_monthly_zph.png" style="width:100%;margin-top:16px;border:2px solid #e2e8f0;border-radius:10px" alt="">
+      <p class="cap" style="font-size:19px"><b>Key success metric: Zero-Power Hours per connection per month during supply deficits.</b> Identical inputs for both strategies, fixed seed, open code.</p>
+    </div>
+  </div>
+  <div class="foot"><span>Schneider Electric Hackathon | Grid Reliability — Renewable Intermittency</span><span>11</span></div>
+</section>
+
+<!-- 12 FEASIBILITY (round 1) -->
+<section class="slide">
+  <img class="orig" src="orig/r1-10.jpg" alt="">
+  <div class="patch" style="left:80px;top:52px;width:40px;height:34px"></div><div style="position:absolute;left:86px;top:50px;font-size:26px;font-weight:700;letter-spacing:.16em;color:#0f766e">12</div>
+  <div class="patch" style="left:1790px;top:982px;width:56px;height:40px"></div><div style="position:absolute;right:90px;top:986px;font-size:22px;color:#334155">12</div>
+</section>
+
+<!-- 13 BUSINESS (round 1) -->
+<section class="slide">
+  <img class="orig" src="orig/r1-11.jpg" alt="">
+  <div class="patch" style="left:80px;top:52px;width:40px;height:34px"></div><div style="position:absolute;left:86px;top:50px;font-size:26px;font-weight:700;letter-spacing:.16em;color:#0f766e">13</div>
+  <div class="patch" style="left:1790px;top:982px;width:56px;height:40px"></div><div style="position:absolute;right:90px;top:986px;font-size:22px;color:#334155">13</div>
+</section>
+
+<!-- 14 COST + NEXT STEPS -->
+<section class="slide">
+  <div class="frame"></div><div class="eyebrow"><b>14</b>COST AND NEXT STEPS</div><div class="brand">NeverDark</div>
+  <h1 class="t">Cheap to try, staged to scale</h1>
+  <div class="body grid" style="grid-template-columns:1fr 1.35fr;gap:34px">
+    <div class="grid" style="gap:18px;align-content:start">
+      <div class="card tint"><p class="h3" style="margin-bottom:6px">Cost to build this prototype</p><p><b>₹0</b> in licences, cloud or hardware. Open-source Python and JavaScript, plus GitHub's free tiers for CI and hosting. Built with team time only.</p></div>
+      <div class="card"><p class="h3" style="margin-bottom:6px">Cost to scale</p>
+        <table style="font-size:20px"><tr><td>NeverDark Lite (software only)</td><td class="n">₹56k Mood Lights + ₹2,400/month per DT</td></tr>
+        <tr><td>Full hub per transformer</td><td class="n">₹18.3 L (≈ ₹6,520 per connection)</td></tr>
+        <tr><td>Household</td><td class="n">₹30/month (≈ ₹1/day), BPL free</td></tr>
+        <tr><td>Hub payback</td><td class="n">≈ 3.9 years with availability fee + 50% grant</td></tr></table></div>
+    </div>
+    <div>
+      <p class="h3">Who uses it, and how it rolls out</p>
+      <div class="grid" style="gap:14px">
+        <div class="row"><span class="num">1</span><div><p><b>Months 0–3 · Lab with a DISCOM:</b> connect to the RDSS meter head-end API (DLMS/COSEM load-limit), run the edge controller on a pole-mounted single-board computer, test on 10 real meters.</p></div></div>
+        <div class="row"><span class="num">2</span><div><p><b>Months 3–9 · Ward pilot:</b> Lite on 5 transformers and 1 hub where meters already communicate. Users: DISCOM control room, 1 SHG Energy Sakhi, ASHA worker, ~1,200 homes. KPIs: zero-power hours, deficits met without a trip, complaints, credits paid.</p></div></div>
+        <div class="row"><span class="num">3</span><div><p><b>Years 1–2 · District:</b> Lite across a feeder cluster; hubs at the 10–20% most-stressed transformers. Integrate as a resource beneath EcoStruxure ADMS / DERMS.</p></div></div>
+        <div class="row"><span class="num">4</span><div><p><b>Year 3+ · State:</b> a standard module through AMI providers and ADMS vendors, under a regulated flex tariff.</p></div></div>
+      </div>
+      <div class="card warm" style="margin-top:16px"><p style="font-size:21px"><b>What would help us next:</b> an EcoStruxure ADMS/DERMS sandbox and mentoring, a DISCOM pilot letter, and a regulatory sandbox for consumer-protective capping.</p></div>
+    </div>
+  </div>
+  <div class="foot"><span>Schneider Electric Hackathon | Grid Reliability — Renewable Intermittency</span><span>14</span></div>
+</section>
+
+<!-- 15 THANK YOU -->
+<section class="slide">
+  <div class="frame"></div><div class="brand">NeverDark</div>
+  <div style="position:absolute;left:0;right:0;top:170px;text-align:center">
+    <div style="font-size:96px;font-weight:700;color:#1f2937">Thank you</div>
+    <div style="font-size:36px;color:#d97706;font-weight:700;margin-top:6px">Dim, don't drop.</div>
+  </div>
+  <div style="position:absolute;left:330px;right:330px;top:420px;display:grid;grid-template-columns:1fr 1fr;gap:60px">
+    <div class="card tint" style="text-align:center"><img src="qr_demo.svg" style="width:260px;height:260px" alt=""><p style="font-size:26px;font-weight:700;margin-top:10px">Try the live prototype</p><p class="teal" style="font-size:23px">pranav-1307.github.io/Zynq_NeverDark</p></div>
+    <div class="card" style="text-align:center"><img src="qr_repo.svg" style="width:260px;height:260px" alt=""><p style="font-size:26px;font-weight:700;margin-top:10px">Source code and tests</p><p class="teal" style="font-size:23px">github.com/Pranav-1307/Zynq_NeverDark</p></div>
+  </div>
+  <div style="position:absolute;left:0;right:0;top:900px;text-align:center;font-size:23px;color:#475569">Team Zynq · Pranav D, Prithiksha K S, Rithanyaa R, Sachin Sivesh R K · PSG Institute of Technology and Applied Research</div>
+  <div class="foot"><span>Schneider Electric Hackathon | Grid Reliability — Renewable Intermittency</span><span>15</span></div>
+</section>
+</body></html>
