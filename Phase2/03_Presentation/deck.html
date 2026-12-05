@@ -56,7 +56,7 @@ td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; }
   </div>
   <div style="position:absolute;left:104px;top:760px;width:820px;background:#f1f5f9;border-radius:12px;padding:22px 26px">
     <p style="font-size:22px"><b>Team name:</b> Zynq</p>
-    <p style="font-size:22px"><b>Members:</b> Pranav D, Prithiksha K S, Rithanyaa R, Sachin Sivesh R K</p>
+    <p style="font-size:22px"><b>Members:</b> Prithiksha K S (Team Lead), Pranav D, Rithanyaa R, Sachin Sivesh R K</p>
     <p style="font-size:22px"><b>Institution:</b> PSG Institute of Technology and Applied Research</p>
   </div>
   <div style="position:absolute;left:990px;top:150px;width:850px">
@@ -247,14 +247,17 @@ td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; }
 <!-- 12 CHANGEOVER CIRCUIT AT EACH HOME -->
 <section class="slide">
   <div class="frame"></div><div class="eyebrow"><b>12</b>FEASIBILITY · SAFETY AT THE HOUSE</div><div class="brand">NeverDark</div>
-  <h1 class="t">Automatic grid / community-battery changeover at each home</h1>
-  <div class="body grid" style="grid-template-columns:1fr 880px;gap:40px">
-    <div><p class="h3">What each element does</p>
-      <table style="font-size:19px"><tr><th>Element</th><th>Description</th></tr><tr><td style="width:30%"><b>Phase · Primary supply</b></td><td>Live conductor of the grid (TNEB) supply, the normal source for the home</td></tr><tr><td style="width:30%"><b>C1 (coil)</b></td><td>Contactor coil connected across the grid supply; energised whenever grid voltage is present</td></tr><tr><td style="width:30%"><b>C1 · NO</b></td><td>Normally open main contact of C1; closes when the grid is on and connects the grid to the output</td></tr><tr><td style="width:30%"><b>Phase · Community battery</b></td><td>Live conductor from the shared community battery (inverter output), the backup source</td></tr><tr><td style="width:30%"><b>C1NC</b></td><td>Normally closed contact of C1 in the battery line; opens while the grid is on, so the battery is cut off from C2 and the output</td></tr><tr><td style="width:30%"><b>C2 (coil)</b></td><td>Contactor coil fed from the battery through C1NC; energised only when the grid is off</td></tr><tr><td style="width:30%"><b>C2 · NO</b></td><td>Normally open main contact of C2; closes when C2 is energised and connects the battery to the output</td></tr><tr><td style="width:30%"><b>output</b></td><td>Phase feed to the home's critical circuit, from the grid (via C1) or the battery (via C2)</td></tr><tr><td style="width:30%"><b>neutral · N</b></td><td>Common neutral shared by both sources and the home</td></tr></table>
+  <h1 class="t">Safe by design: the battery can never back-feed the grid</h1>
+  <div class="body grid" style="grid-template-columns:1fr 860px;gap:36px">
+    <div class="grid" style="gap:14px;align-content:start">
+      <div><p class="h3" style="margin-bottom:6px">What each element does</p>
+        <table style="font-size:17px"><tr><th style="padding:4px 10px">Element</th><th style="padding:4px 10px">Description</th></tr><tr><td style="width:34%;padding:6px 10px"><b>Main 230V Supply (P, N)</b></td><td style="padding:6px 10px">Grid supply from the transformer, the normal source</td></tr><tr><td style="width:34%;padding:6px 10px"><b>C1 coil</b></td><td style="padding:6px 10px">Across main P and N; energised whenever grid voltage is present</td></tr><tr><td style="width:34%;padding:6px 10px"><b>C1 (NO)</b></td><td style="padding:6px 10px">Main P to O/P Phase; closes on grid, opens to isolate a dead grid</td></tr><tr><td style="width:34%;padding:6px 10px"><b>Inverter Supply</b></td><td style="padding:6px 10px">Community battery hub inverter (phase and neutral), the backup source</td></tr><tr><td style="width:34%;padding:6px 10px"><b>C1 (NC)</b></td><td style="padding:6px 10px">In series with the inverter phase; open while the grid is on, locking out C2</td></tr><tr><td style="width:34%;padding:6px 10px"><b>C2 coil</b></td><td style="padding:6px 10px">After C1 (NC) to inverter neutral; energised only when the grid is off</td></tr><tr><td style="width:34%;padding:6px 10px"><b>C2 (NO)</b></td><td style="padding:6px 10px">After C1 (NC) to O/P Phase; connects the battery to the load</td></tr><tr><td style="width:34%;padding:6px 10px"><b>O/P Phase · N</b></td><td style="padding:6px 10px">Combined phase output and common neutral feeding the critical circuit</td></tr></table></div>
+      <div class="card tint" style="padding:14px 20px"><p class="h3" style="margin-bottom:4px;font-size:22px">How the changeover works</p>
+        <ul style="padding-left:20px"><li style="font-size:18px;margin:4px 0"><b>Grid normal (deficit or normal mode):</b> Main 230V energizes contactor C1, closing C1 (NO) to feed the load from the transformer while opening C1 (NC) to lock out C2.</li><li style="font-size:18px;margin:4px 0"><b>Grid fault / transformer trip (outage mode):</b> C1 drops out immediately; C1 (NO) isolates the dead grid (preventing street back-feed) and C1 (NC) closes, energizing C2 to connect the community battery via C2 (NO).</li><li style="font-size:18px;margin:4px 0"><b>Grid restoration:</b> Returning 230V supply re-energizes C1, instantly opening C1 (NC) to drop C2 before transferring the load back to the transformer.</li></ul></div>
     </div>
-    <div><p class="h3" style="margin-bottom:6px">Changeover circuit</p>
-      <img src="../05_Changeover_Circuit/NeverDark_Changeover_Circuit.svg" style="width:880px;height:auto;display:block" alt="">
-      <div class="card tint" style="margin-top:6px;padding:14px 20px"><p style="font-size:20px"><b>Grid on:</b> C1 picks up, C1 NO feeds the home and C1NC opens, so the battery stays disconnected. <b>Grid off:</b> C1 drops, C1NC closes, C2 picks up and C2 NO feeds the home from the community battery.</p></div>
+    <div><p class="h3" style="margin-bottom:6px">Interlocked hub changeover at the transformer (DT-114 critical circuit)</p>
+      <img src="../05_Changeover_Circuit/NeverDark_Changeover_Circuit.svg" style="width:860px;height:auto;display:block" alt="">
+      <p class="cap" style="font-size:19px;margin-top:4px">Hardware-interlocked contactor logic (C1 NC in series with C2) guarantees the 50 kW hub inverter can never parallel with or back-feed the LV street during network faults.</p>
     </div>
   </div>
   <div class="foot"><span>Schneider Electric Hackathon | Grid Reliability — Renewable Intermittency</span><span>12</span></div>
@@ -307,7 +310,7 @@ td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; }
     <div class="card" style="text-align:center"><a href="https://github.com/Pranav-1307/Zynq_NeverDark"><img src="qr_repo.svg" style="width:230px;height:230px" alt=""></a><p style="font-size:26px;font-weight:700;margin-top:10px">Source code and tests</p><p class="teal" style="font-size:19px;word-break:break-all"><a href="https://github.com/Pranav-1307/Zynq_NeverDark" style="color:inherit;text-decoration:none">github.com/Pranav-1307/Zynq_NeverDark</a></p></div>
     <div class="card" style="text-align:center;background:#ede9fe;border-color:#c4b5fd"><a href="https://github.com/Pranav-1307/Zynq_NeverDark/blob/21d9e042a87a4c8dec782d5b06fae5a47c159fd3/08_Phase2_Submission/NeverDark_Expert_Opinion_TNEB.pdf"><img src="qr_expert.svg" style="width:230px;height:230px" alt=""></a><p style="font-size:26px;font-weight:700;margin-top:10px">Expert opinion (TNEB)</p><p class="teal" style="font-size:19px">Signed questionnaire, 26-year TNEB engineer</p></div>
   </div>
-  <div style="position:absolute;left:0;right:0;top:900px;text-align:center;font-size:23px;color:#475569">Team Zynq · Pranav D, Prithiksha K S, Rithanyaa R, Sachin Sivesh R K · PSG Institute of Technology and Applied Research</div>
+  <div style="position:absolute;left:0;right:0;top:900px;text-align:center;font-size:23px;color:#475569">Team Zynq · Prithiksha K S (Team Lead), Pranav D, Rithanyaa R, Sachin Sivesh R K · PSG Institute of Technology and Applied Research</div>
   <div class="foot"><span>Schneider Electric Hackathon | Grid Reliability — Renewable Intermittency</span><span>15</span></div>
 </section>
 </body></html>
