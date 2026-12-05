@@ -215,3 +215,11 @@ img.fig { width: 100%; height: auto; border-radius: 10px; border: 1px solid var(
   .meters { gap: 2px; }
   .caption { font-size: 16px; }
 }
+
+/* changeover circuit demo */
+.chg .live { stroke-dasharray: 9 7; animation: chgflow .8s linear infinite; }
+@keyframes chgflow { to { stroke-dashoffset: -16; } }
+.chg-steps { display: grid; gap: 6px; margin-top: 8px; }
+.chg-steps div { padding: 7px 10px; border-radius: 8px; background: #f8fafc; border: 1px solid var(--line); font-size: 13px; color: var(--muted); }
+.chg-steps div.on { background: #f0fdfa; border-color: #0f766e; color: #0f172a; font-weight: 600; }
+@media (prefers-reduced-motion: reduce) { .chg .live { animation: none; } }

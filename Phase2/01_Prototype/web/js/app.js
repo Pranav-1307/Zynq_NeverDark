@@ -29,7 +29,7 @@ const FEEDER_HOMES = FEEDER.reduce((a, d) => a + d.homes, 0);
 const S = {
   keys: null, run: null, runPromise: null, k: 290, playing: false, speed: 2, timer: null,
   params: { reduceKw: 75, response: 0.5, battery: true, cloudLoss: false },
-  view: "overview", baseline: false, home: "H004", lang: "en",
+  view: "overview", baseline: false, home: "H004", lang: "en+hi",
   flow: { target: 330, split: null, req: null, sigs: {}, sent: false, cosigned: false, advisorySent: false },
   outage: { on: false, minutes: 0, restored: false, staggered: true },
   tampered: null, chain: null, ivr: null, forecast: null, sim: null, receiptsFilter: "",
@@ -536,21 +536,94 @@ const TXT = {
     start: cap => `Saving mode until 8 pm. Your limit is ${cap} W. Lights, fans, TV, phone charging are fine. Avoid iron, mixer, heater.`,
     end: "Saving mode over. Full power restored. Thank you - DT-114 avoided a blackout for 280 homes.",
     thanks: kwh => `Thank you! You moved ${kwh} kWh to the afternoon today. Flex Credits will be added after verification.`,
+    never: "Your power never went off.", off: m => `Power was off for ${m} min (rotation turn).`,
+    saving: (m, p) => `Saving mode for ${m} min; you got ${p}% of your usual power.`, credit: r => `Rs ${r} credited to your meter.`,
+    q: "Questions? Missed call 1800-XXX-XXXX",
+  },
+  hi: {
+    adv: "आज शाम 6–8 बजे बिजली की कमी (लाल)। पंप, कपड़े धोना, इस्त्री शाम 4 बजे से पहले कर लें। अभी बिजली सबसे सस्ती है। अपने मीटर पर फ्लेक्स क्रेडिट कमाएँ।",
+    start: cap => `रात 8 बजे तक बचत मोड। आपकी सीमा ${cap} W है। बत्ती, पंखा, टीवी, फ़ोन चार्जिंग चला सकते हैं। इस्त्री, मिक्सर, हीटर न चलाएँ।`,
+    end: "बचत मोड समाप्त। पूरी बिजली बहाल। धन्यवाद - DT-114 पर 280 घरों का ब्लैकआउट टल गया।",
+    thanks: kwh => `धन्यवाद! आपने आज ${kwh} kWh बिजली का उपयोग दोपहर में किया। सत्यापन के बाद फ्लेक्स क्रेडिट जोड़े जाएँगे।`,
+    never: "आपकी बिजली एक बार भी नहीं गई।", off: m => `आपकी बिजली ${m} मिनट बंद रही (बारी के अनुसार)।`,
+    saving: (m, p) => `${m} मिनट बचत मोड; आपको सामान्य बिजली का ${p}% मिला।`, credit: r => `₹${r} आपके मीटर में जमा किए गए।`,
+    q: "सवाल? मिस्ड कॉल 1800-XXX-XXXX",
   },
   ta: {
     adv: "இன்று மாலை 6–8 மணி மின்சாரம் குறைவு. பம்ப், துணி துவைத்தல், இஸ்திரி வேலைகளை மாலை 4 மணிக்கு முன் செய்யுங்கள். மீட்டரில் கிரெடிட் பெறுங்கள்.",
     start: cap => `இரவு 8 மணி வரை சேமிப்பு நிலை. உங்கள் வரம்பு ${cap} W. விளக்கு, மின்விசிறி, டிவி, போன் சார்ஜ் பயன்படுத்தலாம். இஸ்திரி, மிக்ஸி, ஹீட்டர் தவிர்க்கவும்.`,
     end: "சேமிப்பு நிலை முடிந்தது. முழு மின்சாரம் மீண்டும் கிடைக்கிறது. நன்றி — DT-114-இல் 280 வீடுகளுக்கு மின்தடை தவிர்க்கப்பட்டது.",
     thanks: kwh => `நன்றி! இன்று ${kwh} kWh மின் பயன்பாட்டை மதியத்திற்கு மாற்றினீர்கள். சரிபார்த்த பின் கிரெடிட் சேர்க்கப்படும்.`,
+    never: "உங்கள் மின்சாரம் ஒருமுறையும் துண்டிக்கப்படவில்லை.", off: m => `சுழற்சி முறையில் ${m} நிமிடம் மின்சாரம் இல்லை.`,
+    saving: (m, p) => `${m} நிமிடம் சேமிப்பு நிலை; வழக்கமான மின்சாரத்தில் ${p}% கிடைத்தது.`, credit: r => `₹${r} உங்கள் மீட்டரில் வரவு வைக்கப்பட்டது.`,
+    q: "கேள்விகளுக்கு: மிஸ்டு கால் 1800-XXX-XXXX",
+  },
+  te: {
+    adv: "ఈ రోజు సాయంత్రం 6–8 గంటలకు విద్యుత్ కొరత. పంపు, బట్టలు ఉతకడం, ఇస్త్రీ పనులు సాయంత్రం 4 గంటల లోపు చేసుకోండి. ఇప్పుడు విద్యుత్ చౌకగా ఉంది. మీ మీటర్‌లో ఫ్లెక్స్ క్రెడిట్లు పొందండి.",
+    start: cap => `రాత్రి 8 గంటల వరకు పొదుపు మోడ్. మీ పరిమితి ${cap} W. లైట్లు, ఫ్యాన్, టీవీ, ఫోన్ ఛార్జింగ్ వాడవచ్చు. ఇస్త్రీ, మిక్సీ, హీటర్ వాడకండి.`,
+    end: "పొదుపు మోడ్ ముగిసింది. పూర్తి విద్యుత్ తిరిగి వచ్చింది. ధన్యవాదాలు - DT-114 లో 280 ఇళ్లకు బ్లాక్‌అవుట్ తప్పింది.",
+    thanks: kwh => `ధన్యవాదాలు! ఈ రోజు మీరు ${kwh} kWh వినియోగాన్ని మధ్యాహ్నానికి మార్చారు. ధృవీకరణ తర్వాత ఫ్లెక్స్ క్రెడిట్లు జమ అవుతాయి.`,
+    never: "మీ విద్యుత్ ఒక్కసారి కూడా పోలేదు.", off: m => `మీ విద్యుత్ ${m} నిమిషాలు ఆగింది (వంతు ప్రకారం).`,
+    saving: (m, p) => `${m} నిమిషాలు పొదుపు మోడ్; మీ సాధారణ విద్యుత్‌లో ${p}% అందింది.`, credit: r => `₹${r} మీ మీటర్‌లో జమ చేయబడింది.`,
+    q: "ప్రశ్నలకు: మిస్డ్ కాల్ 1800-XXX-XXXX",
+  },
+  kn: {
+    adv: "ಇಂದು ಸಂಜೆ 6–8 ಗಂಟೆಗೆ ವಿದ್ಯುತ್ ಕೊರತೆ. ಪಂಪ್, ಬಟ್ಟೆ ಒಗೆಯುವುದು, ಇಸ್ತ್ರಿ ಕೆಲಸಗಳನ್ನು ಸಂಜೆ 4 ಗಂಟೆಯೊಳಗೆ ಮುಗಿಸಿ. ಈಗ ವಿದ್ಯುತ್ ಅಗ್ಗವಾಗಿದೆ. ನಿಮ್ಮ ಮೀಟರ್‌ನಲ್ಲಿ ಫ್ಲೆಕ್ಸ್ ಕ್ರೆಡಿಟ್ ಗಳಿಸಿ.",
+    start: cap => `ರಾತ್ರಿ 8 ಗಂಟೆಯವರೆಗೆ ಉಳಿತಾಯ ಮೋಡ್. ನಿಮ್ಮ ಮಿತಿ ${cap} W. ದೀಪ, ಫ್ಯಾನ್, ಟಿವಿ, ಫೋನ್ ಚಾರ್ಜಿಂಗ್ ಬಳಸಬಹುದು. ಇಸ್ತ್ರಿ, ಮಿಕ್ಸಿ, ಹೀಟರ್ ಬಳಸಬೇಡಿ.`,
+    end: "ಉಳಿತಾಯ ಮೋಡ್ ಮುಗಿದಿದೆ. ಪೂರ್ಣ ವಿದ್ಯುತ್ ಮರಳಿದೆ. ಧನ್ಯವಾದಗಳು - DT-114 ನಲ್ಲಿ 280 ಮನೆಗಳ ಬ್ಲಾಕ್‌ಔಟ್ ತಪ್ಪಿದೆ.",
+    thanks: kwh => `ಧನ್ಯವಾದಗಳು! ಇಂದು ನೀವು ${kwh} kWh ಬಳಕೆಯನ್ನು ಮಧ್ಯಾಹ್ನಕ್ಕೆ ಬದಲಾಯಿಸಿದ್ದೀರಿ. ಪರಿಶೀಲನೆಯ ನಂತರ ಫ್ಲೆಕ್ಸ್ ಕ್ರೆಡಿಟ್ ಸೇರಿಸಲಾಗುವುದು.`,
+    never: "ನಿಮ್ಮ ವಿದ್ಯುತ್ ಒಮ್ಮೆಯೂ ಕಡಿತಗೊಂಡಿಲ್ಲ.", off: m => `ನಿಮ್ಮ ವಿದ್ಯುತ್ ${m} ನಿಮಿಷ ಸ್ಥಗಿತಗೊಂಡಿತ್ತು (ಸರದಿ ಪ್ರಕಾರ).`,
+    saving: (m, p) => `${m} ನಿಮಿಷ ಉಳಿತಾಯ ಮೋಡ್; ನಿಮ್ಮ ಸಾಮಾನ್ಯ ವಿದ್ಯುತ್‌ನ ${p}% ಸಿಕ್ಕಿತು.`, credit: r => `₹${r} ನಿಮ್ಮ ಮೀಟರ್‌ಗೆ ಜಮೆ ಮಾಡಲಾಗಿದೆ.`,
+    q: "ಪ್ರಶ್ನೆಗಳಿಗೆ: ಮಿಸ್ಡ್ ಕಾಲ್ 1800-XXX-XXXX",
+  },
+  ml: {
+    adv: "ഇന്ന് വൈകിട്ട് 6–8 മണിക്ക് വൈദ്യുതി കുറവ്. പമ്പ്, തുണി അലക്കൽ, ഇസ്തിരി എന്നിവ വൈകിട്ട് 4 മണിക്ക് മുമ്പ് ചെയ്യുക. ഇപ്പോൾ വൈദ്യുതിക്ക് വില കുറവാണ്. നിങ്ങളുടെ മീറ്ററിൽ ഫ്ലെക്സ് ക്രെഡിറ്റ് നേടൂ.",
+    start: cap => `രാത്രി 8 മണി വരെ ലാഭ മോഡ്. നിങ്ങളുടെ പരിധി ${cap} W. ലൈറ്റ്, ഫാൻ, ടിവി, ഫോൺ ചാർജിംഗ് ഉപയോഗിക്കാം. ഇസ്തിരി, മിക്സി, ഹീറ്റർ ഒഴിവാക്കുക.`,
+    end: "ലാഭ മോഡ് അവസാനിച്ചു. പൂർണ്ണ വൈദ്യുതി തിരിച്ചെത്തി. നന്ദി - DT-114-ൽ 280 വീടുകൾക്ക് ബ്ലാക്ക്ഔട്ട് ഒഴിവായി.",
+    thanks: kwh => `നന്ദി! ഇന്ന് നിങ്ങൾ ${kwh} kWh ഉപയോഗം ഉച്ചയിലേക്ക് മാറ്റി. പരിശോധനയ്ക്ക് ശേഷം ഫ്ലെക്സ് ക്രെഡിറ്റ് ചേർക്കും.`,
+    never: "നിങ്ങളുടെ വൈദ്യുതി ഒരിക്കലും മുടങ്ങിയില്ല.", off: m => `നിങ്ങളുടെ വൈദ്യുതി ${m} മിനിറ്റ് മുടങ്ങി (ഊഴം അനുസരിച്ച്).`,
+    saving: (m, p) => `${m} മിനിറ്റ് ലാഭ മോഡ്; സാധാരണ വൈദ്യുതിയുടെ ${p}% ലഭിച്ചു.`, credit: r => `₹${r} നിങ്ങളുടെ മീറ്ററിൽ ക്രെഡിറ്റ് ചെയ്തു.`,
+    q: "സംശയങ്ങൾക്ക്: മിസ്ഡ് കോൾ 1800-XXX-XXXX",
+  },
+  mr: {
+    adv: "आज संध्याकाळी 6–8 वाजता विजेची टंचाई. पंप, कपडे धुणे, इस्त्री ही कामे दुपारी 4 वाजण्यापूर्वी करा. आता वीज सर्वात स्वस्त आहे. तुमच्या मीटरवर फ्लेक्स क्रेडिट मिळवा.",
+    start: cap => `रात्री 8 वाजेपर्यंत बचत मोड. तुमची मर्यादा ${cap} W आहे. दिवे, पंखा, टीव्ही, फोन चार्जिंग वापरू शकता. इस्त्री, मिक्सर, हीटर टाळा.`,
+    end: "बचत मोड संपला. पूर्ण वीज पुन्हा सुरू. धन्यवाद - DT-114 वरील 280 घरांचा ब्लॅकआउट टळला.",
+    thanks: kwh => `धन्यवाद! आज तुम्ही ${kwh} kWh वापर दुपारी हलवला. पडताळणीनंतर फ्लेक्स क्रेडिट जमा होईल.`,
+    never: "तुमची वीज एकदाही गेली नाही.", off: m => `तुमची वीज ${m} मिनिटे बंद होती (पाळीनुसार).`,
+    saving: (m, p) => `${m} मिनिटे बचत मोड; तुम्हाला नेहमीच्या विजेच्या ${p}% मिळाली.`, credit: r => `₹${r} तुमच्या मीटरवर जमा केले.`,
+    q: "प्रश्नांसाठी: मिस्ड कॉल 1800-XXX-XXXX",
+  },
+  bn: {
+    adv: "আজ সন্ধ্যা 6–8টায় বিদ্যুতের ঘাটতি। পাম্প, কাপড় কাচা, ইস্ত্রি বিকেল 4টার আগে সেরে নিন। এখন বিদ্যুৎ সবচেয়ে সস্তা। আপনার মিটারে ফ্লেক্স ক্রেডিট অর্জন করুন।",
+    start: cap => `রাত 8টা পর্যন্ত সাশ্রয় মোড। আপনার সীমা ${cap} W। আলো, পাখা, টিভি, ফোন চার্জিং চালাতে পারেন। ইস্ত্রি, মিক্সার, হিটার চালাবেন না।`,
+    end: "সাশ্রয় মোড শেষ। পূর্ণ বিদ্যুৎ ফিরে এসেছে। ধন্যবাদ - DT-114-এ 280টি বাড়ির ব্ল্যাকআউট এড়ানো গেছে।",
+    thanks: kwh => `ধন্যবাদ! আজ আপনি ${kwh} kWh ব্যবহার দুপুরে সরিয়েছেন। যাচাইয়ের পরে ফ্লেক্স ক্রেডিট যোগ হবে।`,
+    never: "আপনার বিদ্যুৎ একবারও যায়নি।", off: m => `আপনার বিদ্যুৎ ${m} মিনিট বন্ধ ছিল (পালা অনুযায়ী)।`,
+    saving: (m, p) => `${m} মিনিট সাশ্রয় মোড; আপনি স্বাভাবিক বিদ্যুতের ${p}% পেয়েছেন।`, credit: r => `₹${r} আপনার মিটারে জমা হয়েছে।`,
+    q: "প্রশ্নের জন্য: মিসড কল 1800-XXX-XXXX",
   },
 };
+// Default "en+hi" sends every SMS in English and Hindi; any other choice sends that language alone.
+const LANGS = [["en+hi", "English + हिन्दी"], ["en", "English"], ["hi", "हिन्दी"], ["ta", "தமிழ்"], ["te", "తెలుగు"],
+  ["kn", "ಕನ್ನಡ"], ["ml", "മലയാളം"], ["mr", "मराठी"], ["bn", "বাংলা"]];
+const langParts = lang => lang === "en+hi" ? ["en", "hi"] : [lang];
+function receiptText(L, r, dtId, label) {
+  const rupees = (r.flex_credit_paise + r.refund_paise) / 100;
+  const lines = [`NeverDark ${dtId} | ${label}`];
+  lines.push(r.zero_min === 0 ? L.never : L.off(r.zero_min));
+  if (r.capped_min) lines.push(L.saving(r.capped_min, r.served_pct));
+  if (rupees > 0) lines.push(L.credit(rupees.toFixed(2)));
+  lines.push(L.q);
+  return lines.join(" ");
+}
 VIEW_RENDER.home = () => {
   const r = S.run;
   const opts = r.conns.map(c => `<option value="${c.id}" ${c.id === S.home ? "selected" : ""}>${c.id}${c.medical ? " · medical priority" : ""}${c.kind === "shop" ? " · shop" : ""}</option>`).join("");
   return `${head("Step 5 · During the event · Households", "No smartphone needed",
-    "Households see the grid's state on a ₹200 Mood Light, get SMS in Tamil or English, and can ask a free voice line. Pick any home: everything below is that meter's real result from tonight's run.",
+    "Households see the grid's state on a ₹200 Mood Light, get SMS in English and Hindi by default (or their own language), and can ask a free voice line. Pick any home: everything below is that meter's real result from tonight's run.",
     `<div class="row"><select class="btn" id="homeSel">${opts}</select>
-      <div class="row" role="group" aria-label="Language"><button class="btn sm ${S.lang === "en" ? "primary" : ""}" data-lang="en">English</button><button class="btn sm ${S.lang === "ta" ? "primary" : ""}" data-lang="ta">தமிழ்</button></div></div>`)}
+      <label class="row" style="gap:6px;font-size:13px">SMS language <select class="btn" id="langSel" aria-label="SMS language">${LANGS.map(([v, l]) => `<option value="${v}" ${S.lang === v ? "selected" : ""}>${l}</option>`).join("")}</select></label></div>`)}
   ${playerHtml()}
   <div class="grid g3" style="margin-top:14px">
     <div class="card"><h3>Grid Mood Light <span class="sub">3 LEDs, readable without literacy</span></h3>
@@ -567,7 +640,7 @@ VIEW_RENDER.home = () => {
 };
 VIEW_BIND.home = root => {
   $("#homeSel", root).onchange = e => { S.home = e.target.value; S.homePicked = true; S.ivr = null; tick(); };
-  $$("[data-lang]", root).forEach(b => b.onclick = () => { S.lang = b.dataset.lang; render(); });
+  $("#langSel", root).onchange = e => { S.lang = e.target.value; tick(); };
   $$("[data-key]", root).forEach(b => b.onclick = () => { S.ivr = b.dataset.key; tick(); });
 };
 function homeState() {
@@ -581,7 +654,8 @@ function homeState() {
 }
 VIEW_UPDATE.home = () => {
   syncPlayer();
-  const h = homeState(), L = TXT[S.lang];
+  const h = homeState(), parts = langParts(S.lang), L = TXT[parts[0]];
+  const multi = f => parts.map(p => f(TXT[p])).join("\n\n");
   const outage = S.outage.on;
   const colour = outage || h.st === 2 ? "red" : h.ev ? "amber" : "green";
   $("#mood").className = `mood ${colour}`;
@@ -593,12 +667,12 @@ VIEW_UPDATE.home = () => {
   const firstCap = h.r.ctl.trace.find(row => row.event && row.cap_w);
   const capMsg = firstCap ? Math.max(firstCap.cap_w, Math.round(floorKw(h.c) * 1000)) : 750;
   const shifted = h.r.shiftedWh[h.ci] / 1000;
-  const msgs = [[13 * 60 + 30, L.adv]];
-  if (shifted > 0) msgs.push([16 * 60 + 5, L.thanks(fmt(shifted, 2))]);
-  if (firstCap) msgs.push([EVENT_START - 5, L.start(capMsg)]);
-  msgs.push([EVENT_END, L.end]);
-  if (h.rec) msgs.push([EVENT_END + 5, receiptSms(h.rec, "DT-114", "2 Dec evening")]);
-  $("#inbox").innerHTML = msgs.map(([tm, m]) => `<div class="sms ${S.lang === "ta" ? "ta" : ""} ${h.t < tm ? "pending" : ""}"><div class="meta"><span>NeverDark DT-114</span><span>${hhmm(tm)}${h.t < tm ? " · scheduled" : ""}</span></div>${esc(m)}</div>`).join("");
+  const msgs = [[13 * 60 + 30, multi(T => T.adv)]];
+  if (shifted > 0) msgs.push([16 * 60 + 5, multi(T => T.thanks(fmt(shifted, 2)))]);
+  if (firstCap) msgs.push([EVENT_START - 5, multi(T => T.start(capMsg))]);
+  msgs.push([EVENT_END, multi(T => T.end)]);
+  if (h.rec) msgs.push([EVENT_END + 5, multi(T => receiptText(T, h.rec, "DT-114", "2 Dec evening"))]);
+  $("#inbox").innerHTML = msgs.map(([tm, m]) => `<div class="sms ${S.lang === "en" ? "" : "ta"} ${h.t < tm ? "pending" : ""}" style="white-space:pre-line"><div class="meta"><span>NeverDark DT-114</span><span>${hhmm(tm)}${h.t < tm ? " · scheduled" : ""}</span></div>${esc(m)}</div>`).join("");
   $("#ivr").textContent = ivrText(h);
 };
 function ivrText(h) {
@@ -619,6 +693,44 @@ function ivrText(h) {
 }
 
 // ---------------------------------------------------------------- outage
+// Interlocked hub changeover (team's circuit): C1 coil across the grid, C1 NO grid -> O/P;
+// community battery -> C1 NC -> C2 coil, and -> C2 NO -> O/P. States: grid, fault, restoring.
+function changeoverSvg(st) {
+  const grid = st !== "fault", c1 = grid, c1nc = !c1, c2 = c1nc, c1no = st === "grid", c2no = c2;
+  const G = "#0f766e", Bc = "#2563eb", OFF = "#cbd5e1", D = "#1f2937";
+  const w = (x1, y1, x2, y2, live, col) => `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${live ? col : OFF}" stroke-width="${live ? 4 : 3}" class="${live ? "live" : ""}" stroke-linecap="round"/>`;
+  const t = (x, y, s, col = D, a = "middle", sz = 13) => `<text x="${x}" y="${y}" font-size="${sz}" font-weight="700" fill="${col}" text-anchor="${a}">${s}</text>`;
+  const coil = (x, y, on, col) => `<path d="M${x},${y - 22} ${"a 7 5.5 0 0 1 0 11 ".repeat(4)}" fill="${on ? col + "22" : "none"}" stroke="${on ? col : "#94a3b8"}" stroke-width="3"/>`;
+  const stat = (x, y, closed, a = "middle") => t(x, y, closed ? "CLOSED" : "OPEN", closed ? "#16a34a" : "#dc2626", a, 10.5);
+  // vertical NO contact (C1), horizontal NC (C1) and NO (C2)
+  const vNO = (x, y, closed, col) => `<line x1="${x - 16}" y1="${y - 7}" x2="${x + 16}" y2="${y - 7}" stroke="${D}" stroke-width="3"/><line x1="${x - 16}" y1="${y + 7}" x2="${x + 16}" y2="${y + 7}" stroke="${D}" stroke-width="3"/>${closed ? `<line x1="${x}" y1="${y - 7}" x2="${x}" y2="${y + 7}" stroke="${col}" stroke-width="4"/>` : ""}`;
+  const hC = (x, y, closed, nc, col) => `<line x1="${x - 7}" y1="${y - 15}" x2="${x - 7}" y2="${y + 15}" stroke="${D}" stroke-width="3"/><line x1="${x + 7}" y1="${y - 15}" x2="${x + 7}" y2="${y + 15}" stroke="${D}" stroke-width="3"/>${nc ? `<line x1="${x - 17}" y1="${y + 16}" x2="${x + 17}" y2="${y - 16}" stroke="${D}" stroke-width="2.2"/>` : ""}${closed ? `<line x1="${x - 7}" y1="${y}" x2="${x + 7}" y2="${y}" stroke="${col}" stroke-width="4"/>` : ""}`;
+  const outLive = c1no || c2no, outCol = c1no ? G : Bc;
+  return `<svg class="chg" viewBox="0 0 700 380" role="img" aria-label="Interlocked changeover circuit">
+    ${t(150, 34, "P", grid ? G : "#94a3b8")}<circle cx="150" cy="46" r="5" fill="#fff" stroke="${D}" stroke-width="2"/>
+    ${t(132, 98, "Main 230V", "#4338ca", "end")}${t(132, 114, "Supply", "#4338ca", "end")}${t(144, 143, "N", "#4338ca", "end")}
+    ${grid ? "" : t(150, 100, "⚡ fault", "#dc2626", "start", 15)}
+    ${w(155, 46, 470, 46, grid, G)}${w(330, 46, 330, 76, grid, G)}${coil(330, 98, c1, G)}${t(346, 102, "C1", c1 ? G : "#94a3b8", "start")}${w(330, 120, 330, 150, grid, G)}
+    ${w(40, 150, 330, 150, grid, G)}<circle cx="150" cy="150" r="4" fill="${D}"/>
+    ${w(470, 46, 470, 86, grid, G)}${vNO(470, 93, c1no, G)}${t(492, 90, "C1 (NO)", D, "start", 12)}${stat(492, 106, c1no, "start")}${w(470, 100, 470, 150, c1no, G)}
+    ${w(470, 150, 470, 270, c2no && !c1no, Bc)}${w(470, 150, 590, 150, outLive, outCol)}<polygon points="590,144 602,150 590,156" fill="${D}"/>${t(606, 154, "O/P Phase", D, "start", 12)}
+    <circle cx="470" cy="150" r="4" fill="${D}"/>
+    ${t(120, 258, "Phase", "#4338ca")}<circle cx="120" cy="270" r="5" fill="#fff" stroke="${D}" stroke-width="2"/>
+    ${t(120, 236, "Community Battery", "#4338ca")}
+    ${w(125, 270, 223, 270, true, Bc)}${hC(230, 270, c1nc, true, Bc)}${t(230, 304, "C1 (NC)", D, "middle", 12)}${stat(230, 252, c1nc)}
+    ${w(237, 270, 323, 270, c1nc, Bc)}<circle cx="300" cy="270" r="4" fill="${D}"/>
+    ${w(300, 270, 300, 300, c2, Bc)}${coil(300, 322, c2, Bc)}${t(316, 326, "C2", c2 ? Bc : "#94a3b8", "start")}${w(300, 344, 300, 360, c2, Bc)}
+    ${hC(400, 270, c2no, false, Bc)}${t(400, 304, "C2 (NO)", D, "middle", 12)}${stat(400, 252, c2no)}${w(323, 270, 393, 270, c1nc, Bc)}${w(407, 270, 470, 270, c2no, Bc)}<circle cx="470" cy="270" r="4" fill="${D}"/>
+    ${w(40, 150, 40, 360, outLive, "#64748b")}${w(40, 360, 560, 360, outLive, "#64748b")}${w(560, 360, 560, 190, outLive, "#64748b")}${w(560, 190, 590, 190, outLive, "#64748b")}<polygon points="590,184 602,190 590,196" fill="${D}"/>${t(606, 194, "N", D, "start", 12)}
+    <circle cx="120" cy="360" r="4" fill="${D}"/>
+  </svg>`;
+}
+const CHG_STEPS = [
+  ["grid", "Grid normal: Main 230V energizes C1. C1 (NO) closes and feeds the critical circuit from the transformer; C1 (NC) opens and locks out C2."],
+  ["fault", "Grid fault / transformer trip: C1 drops out. C1 (NO) opens and isolates the dead grid (no street back-feed); C1 (NC) closes, energizing C2, and C2 (NO) connects the community battery."],
+  ["restoring", "Grid restoration: returning 230V re-energizes C1. C1 (NC) opens first and drops C2, then C1 (NO) transfers the load back to the transformer."],
+];
+function chgState() { return S.outage.transfer ? "restoring" : S.outage.on ? "fault" : "grid"; }
 const CRIT = [["Clinic medicine fridge", 1.5], ["Anganwadi (childcare)", 1.0], ["Street lights", 2.5], ["Phone charging point", 1.0]];
 VIEW_RENDER.outage = () => {
   const o = S.outage;
@@ -639,6 +751,10 @@ VIEW_RENDER.outage = () => {
       <div class="sms" style="margin-top:12px" ${o.on ? "" : "hidden"}><div class="meta"><span>NeverDark DT-114 → 280 phones</span><span>19:21</span></div>Power cut due to a fault. DISCOM estimate: back by 20:10. Phone charging and medicine fridge: Anganwadi, Ward 12.</div>
     </div>
   </div>
+  <div class="card" style="margin-top:16px"><h3>Changeover circuit at the hub <span class="sub">interlocked contactors C1 and C2, live with the buttons above</span></h3>
+    <div class="grid g2" style="align-items:start"><div id="chg"></div><div><div class="chg-steps" id="chgSteps"></div>
+      <p class="note" style="margin-top:8px">C1 (NC) in series with C2 is a hardware interlock: the community battery can only reach the output while C1 is de-energized, so the 50 kW hub inverter can never parallel with or back-feed the LV street.</p></div></div>
+  </div>
   <div class="card" style="margin-top:16px"><h3>Restoration at 20:10: cold-load pickup <span class="sub">kW on DT-114 in the 40 minutes after supply returns</span></h3>
     <div class="chart">${restoreChart(o.staggered)}</div>
     <div class="legend"><span><i style="background:var(--red)"></i>All homes at once</span><span><i style="background:var(--teal)"></i>6 staggered groups, 5 minutes apart</span><span><i style="background:none;border:2px dashed #0f172a"></i>Transformer rating</span></div>
@@ -647,10 +763,18 @@ VIEW_RENDER.outage = () => {
 };
 VIEW_BIND.outage = root => {
   $("#fault", root).onclick = () => { S.outage.on = true; render(); };
-  $("#restore", root).onclick = () => { S.outage.on = false; render(); };
+  $("#restore", root).onclick = () => {
+    S.outage.on = false; S.outage.transfer = true; render();
+    setTimeout(() => { S.outage.transfer = false; if (S.view === "outage") tick(); }, 1800);
+  };
   $("#stag", root).onchange = e => { S.outage.staggered = e.target.checked; render(); };
 };
-VIEW_UPDATE.outage = () => { const el = $("#sld"); if (el) el.innerHTML = sldSvg(S.outage.on); };
+VIEW_UPDATE.outage = () => {
+  const el = $("#sld"); if (el) el.innerHTML = sldSvg(S.outage.on);
+  const st = chgState(), ch = $("#chg"), steps = $("#chgSteps");
+  if (ch) ch.innerHTML = changeoverSvg(st);
+  if (steps) steps.innerHTML = CHG_STEPS.map(([id, txt]) => `<div class="${id === st ? "on" : ""}">${txt}</div>`).join("");
+};
 function sldSvg(fault) {
   const c = fault ? "#dc2626" : "#0f766e", off = "#cbd5e1";
   return `<svg class="sld" viewBox="0 0 520 250" role="img" aria-label="Single-line diagram">
