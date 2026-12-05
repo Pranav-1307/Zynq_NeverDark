@@ -1,5 +1,5 @@
 // Cross-checks the browser engine against the Python reference (vectors/vectors.json).
-// Run: node --test 07_Prototype/web/test/
+// Run: node --test Phase2/01_Prototype/web/test/
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";

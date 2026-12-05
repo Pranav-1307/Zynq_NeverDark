@@ -11,7 +11,7 @@ it decides how to close the gap in the fixed, published order:
     5. Residual rotation    (only if still short: 15-minute turns, fairest first)
 
 The same algorithm is implemented in JavaScript for the web prototype
-(07_Prototype/web/engine.js). tests/test_vectors.py and web/test/engine.test.mjs
+(Phase2/01_Prototype/web/engine.js). tests/test_vectors.py and web/test/engine.test.mjs
 check that both give the same answer on shared test vectors.
 """
 from __future__ import annotations
