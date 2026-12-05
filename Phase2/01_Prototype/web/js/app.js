@@ -242,9 +242,9 @@ VIEW_RENDER.forecast = () => {
   </div>
   <div class="card" style="margin-top:16px" id="advCard" ${adv ? "" : "hidden"}>
     <h3>What 250 homes on DT-114 receive at 13:30 <span class="sub">SMS works on any feature phone</span></h3>
-    <div class="grid g2">
-      <div class="sms"><div class="meta"><span>NeverDark DT-114</span><span>13:30</span></div>RED evening 6-8 pm. Run pump, washing, ironing before 4 pm. Power is cheapest now. Earn Flex Credits on your meter.</div>
-      <div class="sms ta"><div class="meta"><span>NeverDark DT-114</span><span>13:30</span></div>இன்று மாலை 6–8 மணி மின்சாரம் குறைவு. பம்ப், துணி துவைத்தல், இஸ்திரி வேலைகளை மாலை 4 மணிக்கு முன் செய்யுங்கள். மீட்டரில் கிரெடிட் பெறுங்கள்.</div>
+    <div style="max-width:640px">
+      <label class="row" style="gap:6px;font-size:13px;margin-bottom:8px">SMS language <select class="btn" id="advLang" aria-label="SMS language">${LANGS.map(([v, l]) => `<option value="${v}" ${S.lang === v ? "selected" : ""}>${l}</option>`).join("")}</select></label>
+      <div class="sms ${S.lang === "en" ? "" : "ta"}" style="white-space:pre-line"><div class="meta"><span>NeverDark DT-114</span><span>13:30</span></div>${esc(langParts(S.lang).map(p => TXT[p].adv).join("\n\n"))}</div>
     </div>
     <p class="note" style="margin-top:8px">In the simulation, ${Math.round(S.params.response * 100)}% of homes act on it (${S.run.responsive.filter(Boolean).length} homes) and move
       ${fmt(S.run.summary.neverdark.energy_preshifted_kwh, 1)} kWh out of the evening, worth ${fmt(S.run.summary.neverdark.avg_kw.preshift, 1)} kW of the shortfall.
@@ -253,6 +253,7 @@ VIEW_RENDER.forecast = () => {
 };
 VIEW_BIND.forecast = root => {
   $("#sendAdv", root).onclick = () => { S.flow.advisorySent = true; render(); };
+  $("#advLang", root).onchange = e => { S.lang = e.target.value; render(); };
 };
 
 function forecastChart() {
