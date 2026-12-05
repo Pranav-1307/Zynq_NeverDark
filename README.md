@@ -28,7 +28,7 @@ Phase2/                         Phase 2: working prototype
 
 | What | Where |
 |---|---|
-| Web control room (DISCOM, Energy Sakhi, transformer live, household, outage, audit, security lab) | `Phase2/01_Prototype/web/` (static, no build step) |
+| Web control room (DISCOM, Energy Sakhi, transformer live, household SMS in English + Hindi or 6 regional languages, outage mode with a live interlocked changeover circuit, audit, security lab) | `Phase2/01_Prototype/web/` (static, no build step) |
 | Edge controller (dispatch engine, two-key ECDSA, meter firmware, hash-chained ledger, settlement, forecaster) | `Phase2/01_Prototype/edge/neverdark_edge/` |
 | Tests: 22 Python + 7 cross-language (browser = Python, shared vectors) | `Phase2/01_Prototype/edge/tests/`, `web/test/`, `vectors/` |
 
