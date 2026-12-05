@@ -244,11 +244,24 @@ td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; }
   <div class="foot"><span>Schneider Electric Hackathon | Grid Reliability — Renewable Intermittency</span><span>11</span></div>
 </section>
 
-<!-- 12 FEASIBILITY (round 1) -->
+<!-- 12 SECURITY, SAFETY AND THE INTERLOCKED CHANGEOVER -->
 <section class="slide">
-  <img class="orig" src="orig/r1-10.jpg" alt="">
-  <div class="patch" style="left:80px;top:52px;width:40px;height:34px"></div><div style="position:absolute;left:86px;top:50px;font-size:26px;font-weight:700;letter-spacing:.16em;color:#0f766e">12</div>
-  <div class="patch" style="left:1790px;top:982px;width:56px;height:40px"></div><div style="position:absolute;right:90px;top:986px;font-size:22px;color:#334155">12</div>
+  <div class="frame"></div><div class="eyebrow"><b>12</b>FEASIBILITY · SAFETY AT THE HOUSE</div><div class="brand">NeverDark</div>
+  <h1 class="t">Safe by design: the battery can never back-feed the grid</h1>
+  <div class="body grid" style="grid-template-columns:1fr 900px;gap:40px">
+    <div class="grid" style="gap:18px;align-content:start">
+      <div><p class="h3">Security and safety by design</p>
+        <table style="font-size:19px"><tr><th>Threat</th><th>Design response</th></tr><tr><td style="width:36%"><b>Mass cut-off command</b></td><td>Firmware floor: meter rejects caps below lifeline or beyond the approved window</td></tr><tr><td style="width:36%"><b>Insider or stolen login</b></td><td>Two-key commands (DISCOM + local operator) with rate limits</td></tr><tr><td style="width:36%"><b>Cloud or network failure</b></td><td>Edge controller completes the armed plan; no plan means no caps</td></tr><tr><td style="width:36%"><b>Spoofed meter data</b></td><td>Every home cross-checked against the transformer meter total</td></tr><tr><td style="width:36%"><b>Household privacy</b></td><td>Transformer-level aggregation; consent by missed call (DPDP Act)</td></tr><tr><td style="width:36%"><b>Dispute over curtailment</b></td><td>Signed, hash-chained command log open to the ward committee</td></tr><tr><td style="width:36%"><b>Battery or electrical fault</b></td><td>LFP chemistry, BMS, fire-rated enclosure, interlocked changeover (right)</td></tr></table></div>
+      <div class="card tint"><p class="h3" style="margin-bottom:6px;font-size:24px">How the changeover works</p>
+        <ul style="padding-left:22px"><li style="font-size:20px"><b>Grid on:</b> C1 feeds the home; relay R and C1 hold C2 out.</li>
+        <li style="font-size:20px"><b>Grid fails:</b> C1 and R drop, their NC contacts close, C2 connects the community battery.</li>
+        <li style="font-size:20px"><b>Grid returns:</b> R opens first and drops C2; only then can C1 pull in. Break before make, never both.</li></ul></div>
+    </div>
+    <div><p class="h3" style="margin-bottom:6px">Grid / community-battery changeover at each home</p>
+      <img src="../../03_Design_Artefacts/phase2/NeverDark_Changeover_Interlock.svg" style="width:900px;height:auto;display:block" alt="">
+    </div>
+  </div>
+  <div class="foot"><span>Schneider Electric Hackathon | Grid Reliability — Renewable Intermittency</span><span>12</span></div>
 </section>
 
 <!-- 13 BUSINESS (round 1) -->
