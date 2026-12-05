@@ -244,21 +244,17 @@ td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; }
   <div class="foot"><span>Schneider Electric Hackathon | Grid Reliability — Renewable Intermittency</span><span>11</span></div>
 </section>
 
-<!-- 12 SECURITY, SAFETY AND THE INTERLOCKED CHANGEOVER -->
+<!-- 12 CHANGEOVER CIRCUIT AT EACH HOME -->
 <section class="slide">
   <div class="frame"></div><div class="eyebrow"><b>12</b>FEASIBILITY · SAFETY AT THE HOUSE</div><div class="brand">NeverDark</div>
-  <h1 class="t">Safe by design: the battery can never back-feed the grid</h1>
-  <div class="body grid" style="grid-template-columns:1fr 900px;gap:40px">
-    <div class="grid" style="gap:18px;align-content:start">
-      <div><p class="h3">Security and safety by design</p>
-        <table style="font-size:19px"><tr><th>Threat</th><th>Design response</th></tr><tr><td style="width:36%"><b>Mass cut-off command</b></td><td>Firmware floor: meter rejects caps below lifeline or beyond the approved window</td></tr><tr><td style="width:36%"><b>Insider or stolen login</b></td><td>Two-key commands (DISCOM + local operator) with rate limits</td></tr><tr><td style="width:36%"><b>Cloud or network failure</b></td><td>Edge controller completes the armed plan; no plan means no caps</td></tr><tr><td style="width:36%"><b>Spoofed meter data</b></td><td>Every home cross-checked against the transformer meter total</td></tr><tr><td style="width:36%"><b>Household privacy</b></td><td>Transformer-level aggregation; consent by missed call (DPDP Act)</td></tr><tr><td style="width:36%"><b>Dispute over curtailment</b></td><td>Signed, hash-chained command log open to the ward committee</td></tr><tr><td style="width:36%"><b>Battery or electrical fault</b></td><td>LFP chemistry, BMS, fire-rated enclosure, interlocked changeover (right)</td></tr></table></div>
-      <div class="card tint"><p class="h3" style="margin-bottom:6px;font-size:24px">How the changeover works</p>
-        <ul style="padding-left:22px"><li style="font-size:20px"><b>Grid on:</b> C1 feeds the home; relay R and C1 hold C2 out.</li>
-        <li style="font-size:20px"><b>Grid fails:</b> C1 and R drop, their NC contacts close, C2 connects the community battery.</li>
-        <li style="font-size:20px"><b>Grid returns:</b> R opens first and drops C2; only then can C1 pull in. Break before make, never both.</li></ul></div>
+  <h1 class="t">Automatic grid / community-battery changeover at each home</h1>
+  <div class="body grid" style="grid-template-columns:1fr 880px;gap:40px">
+    <div><p class="h3">What each element does</p>
+      <table style="font-size:19px"><tr><th>Element</th><th>Description</th></tr><tr><td style="width:30%"><b>Phase · Primary supply</b></td><td>Live conductor of the grid (TNEB) supply, the normal source for the home</td></tr><tr><td style="width:30%"><b>C1 (coil)</b></td><td>Contactor coil connected across the grid supply; energised whenever grid voltage is present</td></tr><tr><td style="width:30%"><b>C1 · NO</b></td><td>Normally open main contact of C1; closes when the grid is on and connects the grid to the output</td></tr><tr><td style="width:30%"><b>Phase · Community battery</b></td><td>Live conductor from the shared community battery (inverter output), the backup source</td></tr><tr><td style="width:30%"><b>C1NC</b></td><td>Normally closed contact of C1 in the battery line; opens while the grid is on, so the battery is cut off from C2 and the output</td></tr><tr><td style="width:30%"><b>C2 (coil)</b></td><td>Contactor coil fed from the battery through C1NC; energised only when the grid is off</td></tr><tr><td style="width:30%"><b>C2 · NO</b></td><td>Normally open main contact of C2; closes when C2 is energised and connects the battery to the output</td></tr><tr><td style="width:30%"><b>output</b></td><td>Phase feed to the home's critical circuit, from the grid (via C1) or the battery (via C2)</td></tr><tr><td style="width:30%"><b>neutral · N</b></td><td>Common neutral shared by both sources and the home</td></tr></table>
     </div>
-    <div><p class="h3" style="margin-bottom:6px">Grid / community-battery changeover at each home</p>
-      <img src="../05_Changeover_Circuit/NeverDark_Changeover_Interlock.svg" style="width:900px;height:auto;display:block" alt="">
+    <div><p class="h3" style="margin-bottom:6px">Changeover circuit</p>
+      <img src="../05_Changeover_Circuit/NeverDark_Changeover_Circuit.svg" style="width:880px;height:auto;display:block" alt="">
+      <div class="card tint" style="margin-top:6px;padding:14px 20px"><p style="font-size:20px"><b>Grid on:</b> C1 picks up, C1 NO feeds the home and C1NC opens, so the battery stays disconnected. <b>Grid off:</b> C1 drops, C1NC closes, C2 picks up and C2 NO feeds the home from the community battery.</p></div>
     </div>
   </div>
   <div class="foot"><span>Schneider Electric Hackathon | Grid Reliability — Renewable Intermittency</span><span>12</span></div>
