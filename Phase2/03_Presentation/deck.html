@@ -51,7 +51,7 @@ td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; }
       <p style="font-size:22px"><b>Live demo:</b> <span class="teal"><a href="https://pranav-1307.github.io/Zynq_NeverDark/" style="color:inherit;text-decoration:none">pranav-1307.github.io/Zynq_NeverDark</a></span></p>
       <p style="font-size:22px;margin-top:6px"><b>Demo video:</b> <span class="teal"><a href="https://youtu.be/cedRfH-q3SA" style="color:inherit;text-decoration:none">youtu.be/cedRfH-q3SA</a></span></p>
       <p style="font-size:22px;margin-top:6px"><b>Expert validation:</b> <span class="teal"><a href="https://github.com/Pranav-1307/Zynq_NeverDark/blob/21d9e042a87a4c8dec782d5b06fae5a47c159fd3/08_Phase2_Submission/NeverDark_Expert_Opinion_TNEB.pdf" style="color:inherit;text-decoration:none">TNEB Asst. Exec. Engineer, 26 yrs: feasibility 5/5</a></span></p>
-      <p style="font-size:22px;margin-top:6px"><b>Code:</b> <span class="teal"><a href="https://github.com/Pranav-1307/Zynq_NeverDark" style="color:inherit;text-decoration:none">github.com/Pranav-1307/Zynq_NeverDark</a></span> &nbsp;(07_Prototype)</p>
+      <p style="font-size:22px;margin-top:6px"><b>Code:</b> <span class="teal"><a href="https://github.com/Pranav-1307/Zynq_NeverDark" style="color:inherit;text-decoration:none">github.com/Pranav-1307/Zynq_NeverDark</a></span> &nbsp;(Phase2/01_Prototype)</p>
     </div>
   </div>
   <div style="position:absolute;left:104px;top:760px;width:820px;background:#f1f5f9;border-radius:12px;padding:22px 26px">
@@ -60,7 +60,7 @@ td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; }
     <p style="font-size:22px"><b>Institution:</b> PSG Institute of Technology and Applied Research</p>
   </div>
   <div style="position:absolute;left:990px;top:150px;width:850px">
-    <img class="shot" src="../../08_Phase2_Submission/screenshots/05a_transformer_live.png" alt="">
+    <img class="shot" src="../06_Screenshots/05a_transformer_live.png" alt="">
     <div class="grid" style="grid-template-columns:repeat(3,1fr);margin-top:26px;gap:18px">
       <div class="card"><div class="kpi teal">0 <span style="font-size:28px" class="red"><s>280</s></span></div><div class="kpil">homes at zero power in a 75 kW deficit (vs feeder trip)</div></div>
       <div class="card"><div class="kpi teal">99.9%</div><div class="kpil">fewer zero-power hours in deficits, one-year simulation</div></div>
@@ -116,7 +116,7 @@ td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; }
   <div class="frame"></div><div class="eyebrow"><b>05</b>PROTOTYPE ARCHITECTURE</div><div class="brand">NeverDark</div>
   <h1 class="t">One algorithm, two runtimes, checked against each other</h1>
   <div class="body" style="display:grid;grid-template-columns:1290px 1fr;gap:30px">
-    <img src="../../02_Architecture/phase2/NeverDark_Prototype_Architecture.png" style="width:1290px;height:auto;border:2px solid #e2e8f0;border-radius:10px" alt="">
+    <img src="../02_Prototype_Architecture/NeverDark_Prototype_Architecture.png" style="width:1290px;height:auto;border:2px solid #e2e8f0;border-radius:10px" alt="">
     <div>
       <p class="h3">Technologies</p>
       <ul style="padding-left:22px">
@@ -144,9 +144,9 @@ td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; }
   <div class="frame"></div><div class="eyebrow"><b>07</b>PROTOTYPE · 17:45–17:50</div><div class="brand">NeverDark</div>
   <h1 class="t">Flex instead of shed: split, sign with key 1, co-sign with key 2</h1>
   <div class="body grid" style="grid-template-columns:1fr 1fr;gap:30px">
-    <div><img class="shot" src="../../08_Phase2_Submission/screenshots/03_discom_flex_request.png" alt="">
+    <div><img class="shot" src="../06_Screenshots/03_discom_flex_request.png" alt="">
       <p class="cap"><b>DISCOM control room.</b> The feeder's 330 kW cut is split across 6 transformers by verified flexibility. DT-114 gets 75 kW. The request is signed in the browser with key 1, and the "trip the feeder" comparison is one click away.</p></div>
-    <div><img class="shot" src="../../08_Phase2_Submission/screenshots/04b_energy_sakhi_cosigned.png" alt="">
+    <div><img class="shot" src="../06_Screenshots/04b_energy_sakhi_cosigned.png" alt="">
       <p class="cap"><b>Energy Sakhi app.</b> The local operator sees a policy checklist (floor, rating, window, rate limit, Medical Priority) evaluated live, then co-signs with key 2. Only then does the edge controller arm the plan.</p></div>
   </div>
   <div class="foot"><span>Schneider Electric Hackathon | Grid Reliability — Renewable Intermittency</span><span>7</span></div>
@@ -157,7 +157,7 @@ td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; }
   <div class="frame"></div><div class="eyebrow"><b>08</b>PROTOTYPE · 18:00–20:00</div><div class="brand">NeverDark</div>
   <h1 class="t">DT-114 live: a 75 kW shortfall, and no home goes dark</h1>
   <div class="body" style="display:grid;grid-template-columns:1080px 1fr;gap:34px">
-    <div><img class="shot" src="../../08_Phase2_Submission/screenshots/05a_transformer_live.png" alt="">
+    <div><img class="shot" src="../06_Screenshots/05a_transformer_live.png" alt="">
       <p class="cap">Every minute: battery → deferrable loads → one common soft cap in 50 W steps → never below the lifeline. The sliders recompute the whole evening in the browser: deficit size, advisory response, battery on or off (NeverDark Lite), cloud-link loss.</p></div>
     <div class="grid" style="gap:16px;align-content:start">
       <div class="card"><div class="kpi teal">0 <span class="red" style="font-size:30px"><s>560</s></span></div><div class="kpil">zero-power connection-hours (feeder trip: 280 homes × 2 h)</div></div>
@@ -175,9 +175,9 @@ td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; }
   <div class="frame"></div><div class="eyebrow"><b>09</b>PROTOTYPE · HOUSEHOLDS AND FAULTS</div><div class="brand">NeverDark</div>
   <h1 class="t">No smartphone needed, and the critical circuit stays on in a fault</h1>
   <div class="body grid" style="grid-template-columns:1fr 1fr;gap:30px;top:180px">
-    <div><img class="shot" src="../../08_Phase2_Submission/screenshots/06a_household_mood_light_sms_ivr.png" alt="">
+    <div><img class="shot" src="../06_Screenshots/06a_household_mood_light_sms_ivr.png" alt="">
       <p class="cap"><b>Household view.</b> Pick any of 280 meters to see its real result: Mood Light colour, the meter display (use, supply, limit, floor, credits), SMS in Tamil or English as the evening unfolds, and the "Ask the Grid" voice line ("Can I run my mixer now?").</p></div>
-    <div><img class="shot" src="../../08_Phase2_Submission/screenshots/07_outage_mode.png" style="aspect-ratio:1440/900;object-fit:cover;object-position:top" alt="">
+    <div><img class="shot" src="../06_Screenshots/07_outage_mode.png" style="aspect-ratio:1440/900;object-fit:cover;object-position:top" alt="">
       <p class="cap"><b>Outage mode.</b> On a feeder fault, the interlock opens (no back-feed) and the battery carries the clinic fridge, anganwadi, street lights and phone charging. Staggered restoration in 6 groups keeps the cold-load surge within the transformer rating.</p></div>
   </div>
   <div class="foot"><span>Schneider Electric Hackathon | Grid Reliability — Renewable Intermittency</span><span>9</span></div>
@@ -205,7 +205,7 @@ td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; }
         <div class="card tint"><div class="kpi teal" style="font-size:48px">CI</div><div class="kpil">GitHub Actions runs every test on every push</div></div>
       </div>
     </div>
-    <div><img class="shot" src="../../08_Phase2_Submission/screenshots/08b_tamper_detected.png" alt="">
+    <div><img class="shot" src="../06_Screenshots/08b_tamper_detected.png" alt="">
       <p class="cap">Settle and audit: change one cap in the log and the SHA-256 chain breaks at that entry. The ward committee can verify the chain with nothing but SHA-256.</p></div>
   </div>
   <div class="foot"><span>Schneider Electric Hackathon | Grid Reliability — Renewable Intermittency</span><span>10</span></div>
@@ -237,18 +237,31 @@ td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; }
         <div class="card" style="padding:16px"><div class="kpi teal" style="font-size:40px">77.7%</div><div class="kpil" style="font-size:17px">kept by the least-served home</div></div>
         <div class="card" style="padding:16px"><div class="kpi teal" style="font-size:40px">39.5/44 h</div><div class="kpil" style="font-size:17px">critical circuit served in faults</div></div>
       </div>
-      <img src="../../04_Simulation/results/chart_monthly_zph.png" style="width:100%;margin-top:16px;border:2px solid #e2e8f0;border-radius:10px" alt="">
+      <img src="../../Phase1/05_Simulation/results/chart_monthly_zph.png" style="width:100%;margin-top:16px;border:2px solid #e2e8f0;border-radius:10px" alt="">
       <p class="cap" style="font-size:19px"><b>Key success metric: Zero-Power Hours per connection per month during supply deficits.</b> Identical inputs for both strategies, fixed seed, open code.</p>
     </div>
   </div>
   <div class="foot"><span>Schneider Electric Hackathon | Grid Reliability — Renewable Intermittency</span><span>11</span></div>
 </section>
 
-<!-- 12 FEASIBILITY (round 1) -->
+<!-- 12 SECURITY, SAFETY AND THE INTERLOCKED CHANGEOVER -->
 <section class="slide">
-  <img class="orig" src="orig/r1-10.jpg" alt="">
-  <div class="patch" style="left:80px;top:52px;width:40px;height:34px"></div><div style="position:absolute;left:86px;top:50px;font-size:26px;font-weight:700;letter-spacing:.16em;color:#0f766e">12</div>
-  <div class="patch" style="left:1790px;top:982px;width:56px;height:40px"></div><div style="position:absolute;right:90px;top:986px;font-size:22px;color:#334155">12</div>
+  <div class="frame"></div><div class="eyebrow"><b>12</b>FEASIBILITY · SAFETY AT THE HOUSE</div><div class="brand">NeverDark</div>
+  <h1 class="t">Safe by design: the battery can never back-feed the grid</h1>
+  <div class="body grid" style="grid-template-columns:1fr 900px;gap:40px">
+    <div class="grid" style="gap:18px;align-content:start">
+      <div><p class="h3">Security and safety by design</p>
+        <table style="font-size:19px"><tr><th>Threat</th><th>Design response</th></tr><tr><td style="width:36%"><b>Mass cut-off command</b></td><td>Firmware floor: meter rejects caps below lifeline or beyond the approved window</td></tr><tr><td style="width:36%"><b>Insider or stolen login</b></td><td>Two-key commands (DISCOM + local operator) with rate limits</td></tr><tr><td style="width:36%"><b>Cloud or network failure</b></td><td>Edge controller completes the armed plan; no plan means no caps</td></tr><tr><td style="width:36%"><b>Spoofed meter data</b></td><td>Every home cross-checked against the transformer meter total</td></tr><tr><td style="width:36%"><b>Household privacy</b></td><td>Transformer-level aggregation; consent by missed call (DPDP Act)</td></tr><tr><td style="width:36%"><b>Dispute over curtailment</b></td><td>Signed, hash-chained command log open to the ward committee</td></tr><tr><td style="width:36%"><b>Battery or electrical fault</b></td><td>LFP chemistry, BMS, fire-rated enclosure, interlocked changeover (right)</td></tr></table></div>
+      <div class="card tint"><p class="h3" style="margin-bottom:6px;font-size:24px">How the changeover works</p>
+        <ul style="padding-left:22px"><li style="font-size:20px"><b>Grid on:</b> C1 feeds the home; relay R and C1 hold C2 out.</li>
+        <li style="font-size:20px"><b>Grid fails:</b> C1 and R drop, their NC contacts close, C2 connects the community battery.</li>
+        <li style="font-size:20px"><b>Grid returns:</b> R opens first and drops C2; only then can C1 pull in. Break before make, never both.</li></ul></div>
+    </div>
+    <div><p class="h3" style="margin-bottom:6px">Grid / community-battery changeover at each home</p>
+      <img src="../05_Changeover_Circuit/NeverDark_Changeover_Interlock.svg" style="width:900px;height:auto;display:block" alt="">
+    </div>
+  </div>
+  <div class="foot"><span>Schneider Electric Hackathon | Grid Reliability — Renewable Intermittency</span><span>12</span></div>
 </section>
 
 <!-- 13 BUSINESS (round 1) -->

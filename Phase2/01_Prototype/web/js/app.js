@@ -862,7 +862,7 @@ VIEW_RENDER.about = () => `${head("How it's built", "Prototype architecture, tes
       <h3 style="margin-top:14px">Data</h3>
       <p class="note" style="font-size:13.5px;color:var(--ink-2)">All loads, weather and events are <b>synthetic</b>, generated from published Indian residential and shop load shapes with a fixed seed. No real household data is used. In a pilot, the inputs become DT meter and RDSS smart-meter data from the DISCOM, IMD weather and SLDC schedules.</p>
       <h3 style="margin-top:14px">Run it yourself</h3>
-      <pre class="json">cd 07_Prototype/edge && pip install -r requirements.txt
+      <pre class="json">cd Phase2/01_Prototype/edge && pip install -r requirements.txt
 python -m pytest            # 22 tests
 python -m neverdark_edge.demo --reduce 75
 cd ../web && node --test test/engine.test.mjs

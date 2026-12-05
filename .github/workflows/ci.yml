@@ -16,15 +16,15 @@ jobs:
         with:
           node-version: "22"
       - name: Python edge controller tests
-        working-directory: 07_Prototype/edge
+        working-directory: Phase2/01_Prototype/edge
         run: |
           pip install -r requirements.txt
           python -m pytest -q
       - name: Browser engine cross-check (Node)
-        working-directory: 07_Prototype/web
+        working-directory: Phase2/01_Prototype/web
         run: node --test test/engine.test.mjs
       - name: One-year simulation runs
-        working-directory: 04_Simulation
+        working-directory: Phase1/05_Simulation
         run: |
           pip install pandas matplotlib
           python neverdark_sim.py > /dev/null
