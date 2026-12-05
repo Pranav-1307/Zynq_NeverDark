@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>NeverDark: interlocked hub changeover</title>
+<style>
+@page { size: 1600px 1000px; margin: 0; }
+html,body{margin:0;padding:0}
+body{width:1600px;height:1000px;font-family:Inter,system-ui,sans-serif;color:#0f172a;background:#fff;position:relative}
+h1{position:absolute;left:48px;top:30px;margin:0;font-size:30px}
+.sub{position:absolute;left:48px;top:76px;font-size:17px;color:#475569}
+.dia{position:absolute;left:40px;top:120px;width:900px}
+.side{position:absolute;left:980px;top:120px;width:580px}
+h3{margin:0 0 8px;font-size:18px;color:#0f766e}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th{text-align:left;font-size:12px;color:#0f766e;text-transform:uppercase;letter-spacing:.06em;border-bottom:2px solid #99d5cb;padding:5px 8px}
+td{border-bottom:1px solid #e5e7eb;padding:6px 8px;vertical-align:top}
+.card{background:#f0fdfa;border:1.5px solid #99d5cb;border-radius:10px;padding:12px 16px;margin-top:16px}
+li{font-size:14px;line-height:1.4;margin:5px 0}
+ul{margin:0;padding-left:18px}
+.cap{position:absolute;left:48px;top:700px;width:880px;font-size:15px;color:#334155}
+.foot{position:absolute;left:48px;right:48px;bottom:24px;font-size:12px;color:#64748b;display:flex;justify-content:space-between}
+</style></head><body>
+<h1>Interlocked hub changeover at the transformer (DT-114 critical circuit)</h1>
+<div class="sub">Where the hub battery meets the grid: two contactors with an electrical interlock decide which source feeds the critical circuit.</div>
+<img class="dia" src="../05_Changeover_Circuit/NeverDark_Changeover_Circuit.svg" alt="">
+<div class="cap">Hardware-interlocked contactor logic (C1 NC in series with C2) guarantees the 50 kW hub inverter can never parallel with or back-feed the LV street during network faults.</div>
+<div class="side">
+  <h3>What each element does</h3>
+  <table><tr><th>Element</th><th>Description</th></tr>
+  <tr><td><b>Main 230V Supply (P, N)</b></td><td>Grid supply from the transformer, the normal source</td></tr>
+  <tr><td><b>C1 coil</b></td><td>Across main P and N; energised whenever grid voltage is present</td></tr>
+  <tr><td><b>C1 (NO)</b></td><td>Main P to O/P Phase; closes on grid, opens to isolate a dead grid</td></tr>
+  <tr><td><b>Community Battery</b></td><td>Shared community battery via the hub inverter (phase and neutral), the backup source</td></tr>
+  <tr><td><b>C1 (NC)</b></td><td>In series with the community battery phase; open while the grid is on, locking out C2</td></tr>
+  <tr><td><b>C2 coil</b></td><td>After C1 (NC) to community battery neutral; energised only when the grid is off</td></tr>
+  <tr><td><b>C2 (NO)</b></td><td>After C1 (NC) to O/P Phase; connects the battery to the load</td></tr>
+  <tr><td><b>O/P Phase · N</b></td><td>Combined phase output and common neutral feeding the critical circuit</td></tr></table>
+  <div class="card"><h3>How the changeover works</h3><ul>
+  <li><b>Grid normal (deficit or normal mode):</b> Main 230V energizes contactor C1, closing C1 (NO) to feed the load from the transformer while opening C1 (NC) to lock out C2.</li>
+  <li><b>Grid fault / transformer trip (outage mode):</b> C1 drops out immediately; C1 (NO) isolates the dead grid (preventing street back-feed) and C1 (NC) closes, energizing C2 to connect the community battery via C2 (NO).</li>
+  <li><b>Grid restoration:</b> Returning 230V supply re-energizes C1, instantly opening C1 (NC) to drop C2 before transferring the load back to the transformer.</li></ul></div>
+</div>
+<div class="foot"><span>NeverDark · Team Zynq · Schneider Electric Hackathon 2026</span><span>Live demo: Outage mode animates this circuit · github.com/Pranav-1307/Zynq_NeverDark</span></div>
+</body></html>
